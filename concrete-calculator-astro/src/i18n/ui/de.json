@@ -1,0 +1,283 @@
+{
+ "meta": {
+  "title": "Betonrechner: Volumen, Säcke und Kosten",
+  "description": "Kostenloser Betonrechner für Platten, Fundamente, Wände und Treppen. Berechne Volumen, Zementsäcke, Sand, Kies und Wasser mit Live-Vorschau."
+ },
+ "h1": "Betonrechner",
+ "header": {
+  "calculators": "Rechner",
+  "about": "Über uns",
+  "contact": "Kontakt",
+  "theme": "Design",
+  "themeLabel": "Zwischen hellem und dunklem Design wechseln"
+ },
+ "footer": {
+  "tagline": "Kostenlose Betonrechner für Platten, Fundamente, Wände, Treppen und mehr. Die Ergebnisse sind Schätzwerte für die Planung.",
+  "calculators": "Rechner",
+  "company": "Unternehmen",
+  "legal": "Rechtliches",
+  "language": "Sprache",
+  "allCalculators": "Alle Rechner",
+  "about": "Über uns",
+  "contact": "Kontakt",
+  "privacy": "Datenschutzerklärung",
+  "terms": "Allgemeine Geschäftsbedingungen",
+  "disclaimer": "Haftungsausschluss",
+  "cookies": "Cookie-Richtlinie",
+  "sitemap": "Sitemap",
+  "copyright": "© 2026 concrete calculator. Alle Rechte vorbehalten. Bestätige die Mengen vor der Bestellung oder dem Betonieren mit deinem Lieferanten oder Ingenieur."
+ },
+ "dir": {
+  "title": "Betonrechner",
+  "groups": [
+   "Basisrechner",
+   "Rechner nach Anwendung",
+   "Rechner nach Form",
+   "Materialrechner"
+  ]
+ },
+ "jump": {
+  "label": "Auf dieser Seite",
+  "items": [
+   "So funktioniert es",
+   "Volumenformeln",
+   "Mischungsverhältnisse",
+   "FAQ"
+  ]
+ },
+ "how": {
+  "h2": "So funktioniert der Betonrechner",
+  "steps": [
+   "Wähle die Form: Platte, Wand, Fundament, Rundstütze, Rohr, Bordstein mit Rinne oder Treppe.",
+   "Gib die Maße ein. Jedes Feld hat eine eigene Einheit, du kannst also Fuß und Zoll oder Meter und Zentimeter mischen.",
+   "Füge einen Verschnittzuschlag hinzu und wähle eine Mischungsklasse. Gesamtvolumen, Zementsäcke, Sand, Kies und Wasser aktualisieren sich bei jeder Eingabe."
+  ]
+ },
+ "formulas": {
+  "h2": "Formeln für das Betonvolumen",
+  "items": [
+   {
+    "h3": "Platte, Wand und Fundament",
+    "code": "Volumen = Länge × Breite × Dicke",
+    "after": ". Bei einer Wand nimmst du die Höhe statt der Breite."
+   },
+   {
+    "h3": "Rundstütze oder rundes Fundament",
+    "code": "Volumen = π × (Durchmesser ÷ 2)² × Höhe",
+    "after": ""
+   },
+   {
+    "h3": "Runde Platte oder Rohr",
+    "code": "Volumen = π ÷ 4 × (außen² − innen²) × Länge",
+    "after": ""
+   },
+   {
+    "h3": "Bordstein mit Rinne",
+    "code": "Volumen = (Bordsteintiefe × Bordsteinhöhe + Rinnenbreite × Plattendicke) × Länge",
+    "after": ""
+   },
+   {
+    "h3": "Treppen",
+    "code": "Volumen = Breite × (Auftritt × Steigung × Stufen × (Stufen − 1) ÷ 2 + Podesttiefe × Steigung × Stufen)",
+    "after": ". Die Formel behandelt die Treppe als Vollbeton vom Boden an."
+   }
+  ]
+ },
+ "mix": {
+  "h2": "Betonmischungen und Materialien",
+  "p": "Die Verhältnisse gelten für Zement : Sand : Kies nach Volumen. Der Rechner multipliziert das Frischbetonvolumen mit 1,54 für das trockene Material und teilt es nach dem Verhältnis auf.",
+  "th": [
+   "Klasse",
+   "Verhältnis",
+   "Typische Verwendung"
+  ],
+  "rows": [
+   [
+    "C15",
+    "1 : 2 : 4",
+    "Wege, Sauberkeitsschichten, nicht tragende Füllungen"
+   ],
+   [
+    "C20",
+    "1 : 1,5 : 3",
+    "Platten, Fundamente, allgemeine Arbeiten"
+   ],
+   [
+    "C25",
+    "1 : 1 : 2",
+    "Balken, Stützen, bewehrte Bauteile"
+   ],
+   [
+    "C30",
+    "1 : 0,75 : 1,5",
+    "Hoch belastete Böden und tragende Bauteile"
+   ]
+  ]
+ },
+ "faq": {
+  "h2": "Beton-FAQ",
+  "intro": "Antworten auf die häufigsten Fragen zu Betonrechnern und zu den Materialien im Beton, in einfacher Sprache.",
+  "groups": [
+   {
+    "title": "Beton berechnen und bestellen",
+    "items": [
+     {
+      "q": "Wie berechne ich, wie viel Beton ich brauche?",
+      "a": "Multipliziere Länge × Breite × Dicke, alles in derselben Einheit. Bei Fuß teilst du das Ergebnis durch 27 und erhältst Kubikyard. Bei Metern ist das Ergebnis schon in Kubikmetern. Der <a href=\"/cubic-yards/\">Kubikyard-Rechner</a> übernimmt das für dich."
+     },
+     {
+      "q": "Wie viel Beton brauche ich für eine 10 × 10 Platte?",
+      "a": "Eine Platte von 10 ft × 10 ft mit 4 in Dicke braucht etwa 1,23 Kubikyard, also etwa 56 Säcke Fertigmischung à 80 lb. Bei 6 in Dicke sind es etwa 1,85 Kubikyard oder etwa 84 Säcke. Rechne 10 % Verschnitt dazu. Probiere den <a href=\"/for-slab/\">Plattenrechner</a>."
+     },
+     {
+      "q": "Wie viele Säcke Beton brauche ich?",
+      "a": "Teile dein Volumen durch die Ergiebigkeit eines Sacks. Ein 80-lb-Sack ergibt etwa 0,6 Kubikfuß (0,022 Kubikyard), ein Kubikyard braucht also etwa 45 Säcke. Manche Marken geben etwa 41 an, lies deshalb das Etikett. Nutze den <a href=\"/bags/\">Sack-Rechner</a>."
+     },
+     {
+      "q": "Wie viel Beton sollte ich zusätzlich bestellen?",
+      "a": "Bestelle 5 bis 10 % mehr für Verschüttetes, unebenen Untergrund und sich wölbende Schalungen. Kleine Arbeiten brauchen 10 %, und manche Bauleute rechnen bei Transportbeton 10 bis 15 % dazu. Zu wenig Beton mitten im Gießen ist viel schlimmer als ein kleiner Rest."
+     },
+     {
+      "q": "Wie viele Kubikfuß hat ein Kubikyard?",
+      "a": "27, denn ein Kubikyard misst 3 ft × 3 ft × 3 ft. Von Kubikfuß zu Kubikyard teilst du durch 27. Ein Kubikyard entspricht etwa 0,765 Kubikmetern."
+     },
+     {
+      "q": "Was ist der 81-Trick für eine 4-Zoll-Platte?",
+      "a": "Teile die Fläche in Quadratfuß durch 81 und erhalte Kubikyard. Bei 200 sq ft ergibt 200 ÷ 81 etwa 2,5 Kubikyard. Der Trick gilt nur für Platten mit 4 Zoll Dicke."
+     },
+     {
+      "q": "Wie viel wiegt Beton?",
+      "a": "Normalbeton wiegt etwa 4.000 lb pro Kubikyard (rund 2 US-Tonnen) oder etwa 2.400 kg pro Kubikmeter. Leichtbeton wiegt weniger. Siehe den <a href=\"/weight/\">Gewichtsrechner</a>."
+     },
+     {
+      "q": "Wie viel Beton fasst ein Fahrmischer?",
+      "a": "Ein Fahrmischer fasst meist bis zu etwa 10 Kubikyard. Viele Lieferanten berechnen für kleine Mengen einen Aufschlag, frage also vor der Bestellung nach der Mindestmenge."
+     },
+     {
+      "q": "Soll ich Säcke oder Transportbeton nehmen?",
+      "a": "Säcke eignen sich für kleine Arbeiten wie eine kleine Terrasse oder einen kurzen Gehweg. Ab etwa einem Kubikyard ist ein Fahrmischer meist schneller und liefert eine gleichmäßigere Mischung. Vergleiche beides mit dem <a href=\"/cost/\">Kostenrechner</a>."
+     },
+     {
+      "q": "Wie viel Beton braucht ein rundes Fundament, eine Stütze oder ein Rohr?",
+      "a": "Rechne π × Radius × Radius × Tiefe. Ein rundes Fundament mit 12 Zoll Durchmesser und 42 Zoll Tiefe braucht etwa 2,75 Kubikfuß, acht davon also etwa 22 Kubikfuß oder 0,81 Kubikyard. Siehe die Rechner für <a href=\"/round-column/\">Rundstützen</a>, <a href=\"/sonotube/\">Sonotube-Schalungsrohre</a> und <a href=\"/deck-footings/\">Terrassenfundamente</a>."
+     },
+     {
+      "q": "Wie viel Zement, Sand und Kies brauche ich?",
+      "a": "Eine übliche Mischung nach Volumen ist 1 Teil Zement, 2 Teile Sand und 3 Teile Kies (1:2:3). Magere Mischungen nutzen 1:2:4, und stärkere Mischungen haben weniger Sand und Kies je Teil Zement. Stelle dein eigenes Verhältnis im Mischungsfeld ein oder nutze die Rechner für <a href=\"/mix/\">Mischung</a> und <a href=\"/aggregate/\">Zuschlag</a>."
+     },
+     {
+      "q": "Wie berechne ich eine unregelmäßige Form?",
+      "a": "Teile die Form in Rechtecke, Kreise oder Dreiecke. Berechne jedes Volumen und addiere die Ergebnisse. Rechne am Ende 10 % Verschnitt dazu."
+     },
+     {
+      "q": "Was kostet Beton?",
+      "a": "Transportbeton wird pro Kubikyard (oder Kubikmeter) plus Lieferung berechnet, und der Preis hängt von Ort und Mischung ab. Gib den Preis deines Lieferanten in den <a href=\"/cost/\">Kostenrechner</a> ein und sieh die Summe und den Preis pro Quadratfuß."
+     }
+    ]
+   },
+   {
+    "title": "Was im Beton steckt",
+    "items": [
+     {
+      "q": "Woraus besteht Beton?",
+      "a": "Beton besteht aus Zement, Sand, Kies (oder Splitt) und Wasser. Manchmal kommen kleine Mengen weiterer Stoffe dazu, die Zusatzmittel, die sein Verhalten verändern. Zement und Wasser bilden eine Paste, die Sand und Steine verbindet."
+     },
+     {
+      "q": "Was ist der Unterschied zwischen Zement, Beton und Mörtel?",
+      "a": "Zement ist ein feines Pulver und nur eine Zutat des Betons. Beton ist Zement mit Sand, Kies und Wasser. Mörtel ist Zement, Sand und Wasser ohne grobe Steine und dient zum Verbinden von Ziegeln und Blöcken."
+     },
+     {
+      "q": "Was ist der Wasserzementwert und warum zählt er?",
+      "a": "Er ist das Gewicht des Wassers geteilt durch das Gewicht des Zements. Ein niedrigerer Wert ergibt stärkeren, haltbareren Beton, und zu viel Wasser macht ihn leicht gießbar, aber schwächer. Ein Wert von 0,45 bis 0,55 ist ein üblicher Ausgangspunkt. Ändere ihn im <a href=\"/mix/\">Mischungsrechner</a>."
+     },
+     {
+      "q": "Was sind Zusatzmittel?",
+      "a": "Zusatzmittel sind Stoffe außer Zement, Wasser und Gesteinskörnung, die vor oder beim Mischen zugegeben werden. Häufig sind Wasserreduzierer, Luftporenbildner, Beschleuniger, die das Erstarren vorziehen, und Verzögerer, die es verlangsamen."
+     },
+     {
+      "q": "Was ist Luftporenbeton?",
+      "a": "Er enthält winzige Luftblasen, die gefrierendem Wasser Platz geben, sodass der Beton Frost-Tau-Schäden übersteht. Er ist in kalten Regionen üblich. Bei gleicher Mischung ist er meist etwas schwächer, frage deshalb deinen Lieferanten nach der passenden Festigkeit."
+     },
+     {
+      "q": "Was macht ein Betonverflüssiger?",
+      "a": "Ein Betonverflüssiger oder Wasserreduzierer macht Beton fließfähiger, ohne mehr Wasser zuzugeben. Starke Versionen, die Fließmittel, können das nötige Wasser um etwa 12 bis 30 % senken, was die Festigkeit stützt."
+     },
+     {
+      "q": "Brauche ich Fasern im Beton?",
+      "a": "Fasern sind kleine Kunststoff- oder Stahlfäden im Beton. Sie helfen, kleine Schwindrisse zu begrenzen. Bei hohen Lasten setzen Bauleute weiter Betonstahl oder Matten ein, folge also deinem Plan oder deinem Ingenieur."
+     }
+    ]
+   },
+   {
+    "title": "Bewehrung, Unterbau und Fugen",
+    "items": [
+     {
+      "q": "Brauche ich Betonstahl oder Matten in einer Platte?",
+      "a": "Beton hält Druck gut aus, Zug und Biegung aber schlecht. Stahl hält Risse eng, damit sie sich nicht ausbreiten. Leichte Terrassen und Wege kommen oft mit Matten aus, Einfahrten und Garagenböden nutzen meist Betonstahl, und tragende Platten brauchen die Planung eines Ingenieurs."
+     },
+     {
+      "q": "Ist Betonstahl oder Mattenbewehrung besser?",
+      "a": "Betonstahl ist stärker und passt am besten zu Fundamenten, Pfeilern und Stützen. Matten sind leichter und schneller verlegt, brauchen aber ein enges Raster und müssen auf Abstandhaltern, den sogenannten Stuhlungen, vom Boden angehoben werden. Sonst liegen sie unten und bringen kaum etwas."
+     },
+     {
+      "q": "Welchen Abstand hat Betonstahl in einer Platte?",
+      "a": "Betonstahl liegt oft im Abstand von 12 bis 18 Zoll in beide Richtungen. Manche Vorschriften setzen die Grenze bei 18 Zoll oder dem Dreifachen der Plattendicke. Dein Bauamt entscheidet, prüfe es also vor dem Betonieren."
+     },
+     {
+      "q": "Wo sollte der Stahl in der Platte liegen?",
+      "a": "Halte den Stahl in der Mitte oder in der oberen Hälfte der Platte, auf Abstandhaltern von etwa 2 Zoll. Stahl, der am Boden liegt, begrenzt Risse kaum."
+     },
+     {
+      "q": "Brauche ich Kies unter einer Betonplatte?",
+      "a": "Ja, fast immer. Eine verdichtete Kiesschicht leitet Wasser ab, trägt die Platte gleichmäßig und hält die Dicke einheitlich, was Beton spart. Nutze mindestens 4 Zoll verdichteten Splitt oder Kies. Sand allein ist keine gute Unterlage. Der <a href=\"/patio/\">Terrassenrechner</a> rechnet den Kies für dich ein."
+     },
+     {
+      "q": "Brauche ich eine Dampfsperre unter der Platte?",
+      "a": "Ja, unter Garagen, Kellern und jeder Platte, die einen Bodenbelag bekommt. Kunststofffolie hält Bodenfeuchte davon ab, in den Beton aufzusteigen. Nutze Folie mit 6 mil oder mehr, überlappe die Stöße um 6 Zoll und klebe sie ab. Platten im Freien brauchen meist keine."
+     },
+     {
+      "q": "In welchem Abstand setze ich Scheinfugen?",
+      "a": "Eine übliche Regel sind 2 bis 3 Mal die Plattendicke in Fuß, also 8 bis 12 ft bei einer 4-Zoll-Platte. Schneide sie auf ein Viertel der Dicke und halte die Felder nahezu quadratisch. Die Rechner für <a href=\"/sidewalk/\">Gehweg</a> und <a href=\"/patio/\">Terrasse</a> zeigen die Aufteilung."
+     },
+     {
+      "q": "Was ist der Unterschied zwischen Scheinfugen und Dehnfugen?",
+      "a": "Eine Scheinfuge ist ein flacher Schnitt, der der Platte sagt, wo sie reißen soll. Eine Dehnfuge oder Trennfuge ist eine Fuge über die volle Dicke, mit weichem Material gefüllt, dort wo die Platte an Wände, Stützen oder Fundamente stößt, damit sie sich getrennt bewegen."
+     }
+    ]
+   },
+   {
+    "title": "Festigkeit, Nachbehandlung und Oberfläche",
+    "items": [
+     {
+      "q": "Welche PSI-Festigkeit brauche ich für eine Einfahrt oder Platte?",
+      "a": "Die meisten Hausplatten und Einfahrten nutzen 3.000 bis 4.000 psi. Nimm 4.000 psi oder mehr für schwere Fahrzeuge oder Frostregionen. Höher ist nicht immer besser: Der Beton kann schwerer zu verarbeiten sein, und Einbau und Nachbehandlung zählen genauso."
+     },
+     {
+      "q": "Wie lange braucht Beton zum Aushärten?",
+      "a": "Beton gewinnt über Wochen an Festigkeit. Du kannst nach 1 bis 2 Tagen darauf gehen, nach etwa 7 Tagen darauf fahren und die volle Festigkeit nach 28 Tagen erwarten. Halte ihn in den ersten 3 bis 7 Tagen feucht oder abgedeckt."
+     },
+     {
+      "q": "Warum ist die Nachbehandlung so wichtig?",
+      "a": "Die Nachbehandlung hält den Beton feucht, während er erhärtet. Schlechte Nachbehandlung kann die Oberfläche viel schwächer lassen als die bestellte Mischung. Decke ihn mit Folie ab, sprühe ein Nachbehandlungsmittel auf oder halte ihn nass."
+     },
+     {
+      "q": "Darf ich Wasser zugeben, damit sich Beton leichter verarbeiten lässt?",
+      "a": "Nein. Zu viel Wasser schwächt den Beton, besonders an der Oberfläche. Bitte deinen Lieferanten stattdessen um einen Verflüssiger oder nutze die richtigen Werkzeuge zum Einbauen und Glätten."
+     },
+     {
+      "q": "Wann kann ich Beton versiegeln?",
+      "a": "Warte etwa 30 Tage und trage dann eine eindringende Versiegelung (Silan oder Siloxan) auf, die Wasser und Salz abhält. Vermeide im ersten Winter Streusalz."
+     },
+     {
+      "q": "Warum reißt Beton, und kann ich es verhindern?",
+      "a": "Beton schwindet beim Trocknen, einige Risse sind also normal. Du kannst sie mit einem niedrigen Wasserzementwert, einem gut verdichteten Unterbau, Scheinfugen und guter Nachbehandlung verringern."
+     },
+     {
+      "q": "Wie dick sollte eine Betonplatte sein?",
+      "a": "4 Zoll sind der Standard für Wege, Terrassen und Pkw-Garagen. Nimm 5 bis 6 Zoll für Lkw und hohe Lasten. Dickere Platten brauchen mehr Beton, vergleiche sie in den Rechnern für <a href=\"/for-slab/\">Platte</a>, <a href=\"/driveway/\">Einfahrt</a> und <a href=\"/for-garage/\">Garage</a>."
+     }
+    ]
+   }
+  ]
+ }
+}

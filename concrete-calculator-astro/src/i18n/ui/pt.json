@@ -1,0 +1,283 @@
+{
+ "meta": {
+  "title": "Calculadora de concreto: volume, sacos e custo",
+  "description": "Calculadora de concreto grátis para lajes, sapatas, muros e escadas. Veja volume, sacos de cimento, areia, brita e água com prévia ao vivo."
+ },
+ "h1": "Calculadora de concreto",
+ "header": {
+  "calculators": "Calculadoras",
+  "about": "Sobre nós",
+  "contact": "Contato",
+  "theme": "Tema",
+  "themeLabel": "Alternar entre tema claro e escuro"
+ },
+ "footer": {
+  "tagline": "Calculadoras de concreto grátis para lajes, sapatas, muros, escadas e mais. Os resultados são estimativas para planejar.",
+  "calculators": "Calculadoras",
+  "company": "Empresa",
+  "legal": "Legal",
+  "language": "Idioma",
+  "allCalculators": "Todas as calculadoras",
+  "about": "Sobre nós",
+  "contact": "Fale conosco",
+  "privacy": "Política de privacidade",
+  "terms": "Termos e condições",
+  "disclaimer": "Aviso legal",
+  "cookies": "Política de cookies",
+  "sitemap": "Mapa do site",
+  "copyright": "© 2026 concrete calculator. Todos os direitos reservados. Confirme as quantidades com seu fornecedor ou engenheiro antes de pedir ou concretar."
+ },
+ "dir": {
+  "title": "Calculadoras de concreto",
+  "groups": [
+   "Calculadoras básicas",
+   "Calculadoras por aplicação",
+   "Calculadoras por forma",
+   "Calculadoras de materiais"
+  ]
+ },
+ "jump": {
+  "label": "Nesta página",
+  "items": [
+   "Como funciona",
+   "Fórmulas de volume",
+   "Traços da mistura",
+   "Perguntas frequentes"
+  ]
+ },
+ "how": {
+  "h2": "Como funciona a calculadora de concreto",
+  "steps": [
+   "Escolha a forma: laje, muro, sapata, coluna redonda, tubo, meio-fio com sarjeta ou escada.",
+   "Informe as dimensões. Cada campo tem sua própria unidade, então você pode misturar pés e polegadas ou metros e centímetros.",
+   "Adicione uma margem de perda e escolha uma classe de mistura. O volume total, os sacos de cimento, a areia, a brita e a água se atualizam enquanto você digita."
+  ]
+ },
+ "formulas": {
+  "h2": "Fórmulas de volume de concreto",
+  "items": [
+   {
+    "h3": "Laje, muro e sapata",
+    "code": "volume = comprimento × largura × espessura",
+    "after": ". Em um muro, use a altura no lugar da largura."
+   },
+   {
+    "h3": "Coluna ou sapata redonda",
+    "code": "volume = π × (diâmetro ÷ 2)² × altura",
+    "after": ""
+   },
+   {
+    "h3": "Laje circular ou tubo",
+    "code": "volume = π ÷ 4 × (externo² − interno²) × comprimento",
+    "after": ""
+   },
+   {
+    "h3": "Meio-fio com sarjeta",
+    "code": "volume = (profundidade do meio-fio × altura do meio-fio + largura da sarjeta × espessura da laje) × comprimento",
+    "after": ""
+   },
+   {
+    "h3": "Escadas",
+    "code": "volume = largura × (piso × espelho × degraus × (degraus − 1) ÷ 2 + profundidade do patamar × espelho × degraus)",
+    "after": ". Esta fórmula trata a escada como concreto maciço a partir do chão."
+   }
+  ]
+ },
+ "mix": {
+  "h2": "Traços de concreto e materiais",
+  "p": "Os traços são cimento : areia : brita em volume. A calculadora multiplica o volume úmido por 1,54 para obter o material seco necessário e o divide conforme o traço.",
+  "th": [
+   "Classe",
+   "Traço",
+   "Uso típico"
+  ],
+  "rows": [
+   [
+    "C15",
+    "1 : 2 : 4",
+    "Caminhos, lastros, enchimentos não estruturais"
+   ],
+   [
+    "C20",
+    "1 : 1,5 : 3",
+    "Lajes, sapatas, trabalhos em geral"
+   ],
+   [
+    "C25",
+    "1 : 1 : 2",
+    "Vigas, colunas, peças armadas"
+   ],
+   [
+    "C30",
+    "1 : 0,75 : 1,5",
+    "Pisos de uso pesado e obras estruturais"
+   ]
+  ]
+ },
+ "faq": {
+  "h2": "Perguntas frequentes sobre concreto",
+  "intro": "Respostas às perguntas mais comuns sobre calculadoras de concreto e os materiais que o compõem, em linguagem simples.",
+  "groups": [
+   {
+    "title": "Calcular e pedir concreto",
+    "items": [
+     {
+      "q": "Como calculo quanto concreto preciso?",
+      "a": "Multiplique comprimento × largura × espessura, tudo na mesma unidade. Se usar pés, divida o resultado por 27 para obter jardas cúbicas. Em metros, o resultado já sai em metros cúbicos. A <a href=\"/cubic-yards/\">calculadora de jardas cúbicas</a> faz isso por você."
+     },
+     {
+      "q": "Quanto concreto preciso para uma laje de 10 × 10?",
+      "a": "Uma laje de 10 ft × 10 ft com 4 in de espessura precisa de cerca de 1,23 jarda cúbica, ou seja, cerca de 56 sacos de mistura de 80 lb. Com 6 in de espessura, são cerca de 1,85 jarda cúbica ou 84 sacos. Some 10% de perda. Experimente a <a href=\"/for-slab/\">calculadora de laje</a>."
+     },
+     {
+      "q": "Quantos sacos de concreto preciso?",
+      "a": "Divida o volume pelo rendimento de um saco. Um saco de 80 lb rende cerca de 0,6 pé cúbico (0,022 jarda cúbica), então uma jarda cúbica pede cerca de 45 sacos. Algumas marcas indicam cerca de 41, por isso leia o rótulo. Use a <a href=\"/bags/\">calculadora de sacos</a>."
+     },
+     {
+      "q": "Quanto concreto a mais devo pedir?",
+      "a": "Peça de 5% a 10% a mais para derramamentos, terreno irregular e formas que estufam. Trabalhos pequenos pedem 10%, e alguns construtores somam de 10% a 15% no concreto usinado. Faltar concreto no meio da concretagem é muito pior do que sobrar um pouco."
+     },
+     {
+      "q": "Quantos pés cúbicos há em uma jarda cúbica?",
+      "a": "27, pois uma jarda cúbica mede 3 ft × 3 ft × 3 ft. Para passar de pés cúbicos para jardas cúbicas, divida por 27. Uma jarda cúbica equivale a cerca de 0,765 metro cúbico."
+     },
+     {
+      "q": "O que é o truque do 81 para uma laje de 4 polegadas?",
+      "a": "Divida a área em pés quadrados por 81 para obter jardas cúbicas. Para 200 sq ft, 200 ÷ 81 dá cerca de 2,5 jardas cúbicas. O truque só vale para lajes de 4 polegadas de espessura."
+     },
+     {
+      "q": "Quanto pesa o concreto?",
+      "a": "O concreto normal pesa cerca de 4.000 lb por jarda cúbica (cerca de 2 toneladas curtas dos EUA), ou perto de 2.400 kg por metro cúbico. Misturas leves pesam menos. Veja a <a href=\"/weight/\">calculadora de peso</a>."
+     },
+     {
+      "q": "Quanto concreto cabe em um caminhão?",
+      "a": "Um caminhão betoneira costuma levar até cerca de 10 jardas cúbicas. Muitos fornecedores cobram um adicional por cargas pequenas, então pergunte pela carga mínima antes de pedir."
+     },
+     {
+      "q": "Devo usar sacos ou concreto usinado?",
+      "a": "Sacos servem para trabalhos pequenos, como um pátio pequeno ou uma calçada curta. A partir de cerca de uma jarda cúbica, o caminhão costuma ser mais rápido e dá uma mistura mais uniforme. Compare os dois na <a href=\"/cost/\">calculadora de custo</a>."
+     },
+     {
+      "q": "Quanto concreto vai em uma sapata redonda, coluna ou tubo?",
+      "a": "Use π × raio × raio × profundidade. Uma sapata redonda de 12 polegadas com 42 polegadas de profundidade pede cerca de 2,75 pés cúbicos, então 8 sapatas pedem cerca de 22 pés cúbicos, ou 0,81 jarda cúbica. Veja as calculadoras de <a href=\"/round-column/\">coluna redonda</a>, <a href=\"/sonotube/\">Sonotube</a> e <a href=\"/deck-footings/\">sapatas de deck</a>."
+     },
+     {
+      "q": "Quanto cimento, areia e brita preciso?",
+      "a": "Uma mistura comum em volume é 1 parte de cimento, 2 de areia e 3 de brita (1:2:3). Misturas pobres usam 1:2:4, e as mais fortes levam menos areia e brita para cada parte de cimento. Defina seu traço no painel da mistura ou use as calculadoras de <a href=\"/mix/\">mistura</a> e <a href=\"/aggregate/\">agregados</a>."
+     },
+     {
+      "q": "Como calculo uma forma irregular?",
+      "a": "Divida a forma em retângulos, círculos ou triângulos. Calcule cada volume e some os resultados. Acrescente 10% de perda no final."
+     },
+     {
+      "q": "Quanto custa o concreto?",
+      "a": "O concreto usinado é vendido por jarda cúbica (ou metro cúbico) mais o frete, e o preço varia conforme o local e a mistura. Digite o preço do seu fornecedor na <a href=\"/cost/\">calculadora de custo</a> para ver o total e o preço por pé quadrado."
+     }
+    ]
+   },
+   {
+    "title": "O que vai no concreto",
+    "items": [
+     {
+      "q": "Do que o concreto é feito?",
+      "a": "O concreto é feito de cimento, areia, brita (ou pedra britada) e água. Às vezes entram pequenas quantidades de outros ingredientes, os aditivos, para mudar seu comportamento. O cimento e a água formam uma pasta que une a areia e as pedras."
+     },
+     {
+      "q": "Qual é a diferença entre cimento, concreto e argamassa?",
+      "a": "O cimento é um pó fino e só um ingrediente do concreto. O concreto é cimento com areia, brita e água. A argamassa é cimento, areia e água sem pedras grandes, usada para assentar tijolos e blocos."
+     },
+     {
+      "q": "O que é o fator água/cimento e por que importa?",
+      "a": "É o peso da água dividido pelo peso do cimento. Um fator menor dá concreto mais forte e durável, e água demais deixa o concreto fácil de lançar, mas mais fraco. Um fator de 0,45 a 0,55 é um ponto de partida comum. Altere-o na <a href=\"/mix/\">calculadora de mistura</a>."
+     },
+     {
+      "q": "O que são aditivos?",
+      "a": "Aditivos são ingredientes além do cimento, da água e dos agregados, adicionados antes ou durante a mistura. Os mais comuns são redutores de água, incorporadores de ar, aceleradores que adiantam a pega e retardadores que a atrasam."
+     },
+     {
+      "q": "O que é concreto com ar incorporado?",
+      "a": "Ele tem bolhas de ar minúsculas que dão espaço à água que congela, e assim resiste a danos de gelo e degelo. É comum em lugares frios. Costuma ser um pouco menos resistente na mesma mistura, por isso peça ao fornecedor a resistência certa."
+     },
+     {
+      "q": "Para que serve um plastificante?",
+      "a": "Um plastificante, ou redutor de água, deixa o concreto mais fluido sem adicionar mais água. Versões fortes, os superplastificantes, podem reduzir a água necessária em cerca de 12% a 30%, o que ajuda a resistência."
+     },
+     {
+      "q": "Preciso de fibras no concreto?",
+      "a": "Fibras são pequenos fios de plástico ou aço misturados ao concreto. Ajudam a controlar fissuras pequenas de retração. Para cargas pesadas, os construtores ainda usam vergalhão ou tela, então siga seu projeto ou seu engenheiro."
+     }
+    ]
+   },
+   {
+    "title": "Armadura, base e juntas",
+    "items": [
+     {
+      "q": "Preciso de vergalhão ou tela soldada em uma laje?",
+      "a": "O concreto resiste bem à compressão, mas pouco à tração e à flexão. O aço mantém as fissuras fechadas para que não se espalhem. Pátios e caminhos leves podem levar só tela, garagens e entradas costumam levar vergalhão, e lajes estruturais pedem o projeto de um engenheiro."
+     },
+     {
+      "q": "Vergalhão ou tela soldada: qual é melhor?",
+      "a": "O vergalhão é mais forte e funciona melhor em sapatas, pilares e colunas. A tela é mais leve e rápida de colocar, mas a malha precisa ser pequena e a tela deve ficar elevada do chão sobre apoios chamados caranguejos. Senão ela termina no fundo e ajuda pouco."
+     },
+     {
+      "q": "Qual deve ser o espaçamento do vergalhão em uma laje?",
+      "a": "O vergalhão costuma ficar a cada 12 a 18 polegadas nas duas direções. Algumas normas fixam o limite em 18 polegadas ou três vezes a espessura da laje. A prefeitura decide, então consulte antes de concretar."
+     },
+     {
+      "q": "Onde o aço deve ficar na laje?",
+      "a": "Mantenha o aço no meio ou na metade superior da laje, sobre apoios de cerca de 2 polegadas. Aço deitado no chão controla muito pouco as fissuras."
+     },
+     {
+      "q": "Preciso de brita embaixo de uma laje de concreto?",
+      "a": "Sim, quase sempre. Uma base de brita compactada drena a água, apoia a laje de forma uniforme e mantém a espessura constante, o que economiza concreto. Use pelo menos 4 polegadas de pedra britada ou brita compactada. Areia sozinha não é uma boa base. A <a href=\"/patio/\">calculadora de pátio</a> soma a brita para você."
+     },
+     {
+      "q": "Preciso de barreira de vapor embaixo da laje?",
+      "a": "Sim, sob garagens, porões e qualquer laje que receba piso. A lona plástica impede a umidade do solo de subir para o concreto. Use plástico de 6 mil ou mais grosso, sobreponha as emendas em 6 polegadas e cole com fita. Lajes externas normalmente não precisam."
+     },
+     {
+      "q": "Qual o espaçamento das juntas de controle?",
+      "a": "Uma regra comum é espaçá-las de 2 a 3 vezes a espessura da laje em pés, ou seja, de 8 a 12 ft para uma laje de 4 polegadas. Corte-as a um quarto da espessura e mantenha os painéis quase quadrados. As calculadoras de <a href=\"/sidewalk/\">calçada</a> e <a href=\"/patio/\">pátio</a> mostram o desenho."
+     },
+     {
+      "q": "Qual a diferença entre juntas de controle e de dilatação?",
+      "a": "Uma junta de controle é um corte raso que indica à laje onde rachar. Uma junta de dilatação, ou de isolamento, é um vão de espessura total, preenchido com material macio, onde a laje encosta em paredes, colunas ou sapatas para que se movam separadamente."
+     }
+    ]
+   },
+   {
+    "title": "Resistência, cura e acabamento",
+    "items": [
+     {
+      "q": "Qual resistência em PSI preciso para uma entrada ou laje?",
+      "a": "A maioria das lajes e entradas de casas usa de 3.000 a 4.000 psi. Use 4.000 psi ou mais para veículos pesados ou regiões com geada. Mais alto nem sempre é melhor: pode ser mais difícil de trabalhar, e o lançamento e a cura importam igualmente."
+     },
+     {
+      "q": "Quanto tempo o concreto leva para curar?",
+      "a": "O concreto continua ganhando resistência por semanas. Você pode caminhar sobre ele após 1 a 2 dias, dirigir sobre ele após cerca de 7 dias e esperar a resistência total aos 28 dias. Mantenha-o úmido ou coberto nos primeiros 3 a 7 dias."
+     },
+     {
+      "q": "Por que a cura é tão importante?",
+      "a": "A cura mantém o concreto úmido enquanto ele endurece. Uma cura ruim pode deixar a superfície bem mais fraca do que a mistura que você comprou. Cubra com plástico, aplique um produto de cura ou mantenha molhado."
+     },
+     {
+      "q": "Posso adicionar água para facilitar o trabalho com o concreto?",
+      "a": "Não. Água demais enfraquece o concreto, principalmente na superfície. Peça ao fornecedor um plastificante ou use as ferramentas certas para lançar e acabar."
+     },
+     {
+      "q": "Quando posso selar o concreto?",
+      "a": "Espere cerca de 30 dias e aplique um selador penetrante (silano ou siloxano) para barrar água e sal. Evite sais de degelo no primeiro inverno."
+     },
+     {
+      "q": "Por que o concreto racha, e dá para evitar?",
+      "a": "O concreto encolhe ao secar, então algumas fissuras são normais. Você pode reduzi-las com um fator água/cimento baixo, uma base bem compactada, juntas de controle e boa cura."
+     },
+     {
+      "q": "Qual deve ser a espessura de uma laje de concreto?",
+      "a": "4 polegadas é o padrão para caminhos, pátios e garagens de carros. Use de 5 a 6 polegadas para caminhões e cargas pesadas. Lajes mais grossas pedem mais concreto, então compare nas calculadoras de <a href=\"/for-slab/\">laje</a>, <a href=\"/driveway/\">entrada</a> e <a href=\"/for-garage/\">garagem</a>."
+     }
+    ]
+   }
+  ]
+ }
+}

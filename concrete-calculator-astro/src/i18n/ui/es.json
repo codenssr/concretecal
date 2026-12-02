@@ -1,0 +1,283 @@
+{
+ "meta": {
+  "title": "Calculadora de concreto: volumen, bolsas y costo",
+  "description": "Calculadora de concreto gratis para losas, zapatas, muros y escaleras. Obtén volumen, bolsas de cemento, arena, grava y agua con vista previa en vivo."
+ },
+ "h1": "Calculadora de concreto",
+ "header": {
+  "calculators": "Calculadoras",
+  "about": "Nosotros",
+  "contact": "Contacto",
+  "theme": "Tema",
+  "themeLabel": "Cambiar entre tema claro y oscuro"
+ },
+ "footer": {
+  "tagline": "Calculadoras de concreto gratis para losas, zapatas, muros, escaleras y más. Los resultados son estimaciones para planificar.",
+  "calculators": "Calculadoras",
+  "company": "Empresa",
+  "legal": "Legal",
+  "language": "Idioma",
+  "allCalculators": "Todas las calculadoras",
+  "about": "Quiénes somos",
+  "contact": "Contacto",
+  "privacy": "Política de privacidad",
+  "terms": "Términos y condiciones",
+  "disclaimer": "Aviso legal",
+  "cookies": "Política de cookies",
+  "sitemap": "Mapa del sitio",
+  "copyright": "© 2026 concrete calculator. Todos los derechos reservados. Confirma las cantidades con tu proveedor o ingeniero antes de pedir o vaciar el concreto."
+ },
+ "dir": {
+  "title": "Calculadoras de concreto",
+  "groups": [
+   "Calculadoras básicas",
+   "Calculadoras por aplicación",
+   "Calculadoras por forma",
+   "Calculadoras de materiales"
+  ]
+ },
+ "jump": {
+  "label": "En esta página",
+  "items": [
+   "Cómo funciona",
+   "Fórmulas de volumen",
+   "Proporciones de mezcla",
+   "Preguntas frecuentes"
+  ]
+ },
+ "how": {
+  "h2": "Cómo funciona la calculadora de concreto",
+  "steps": [
+   "Elige la forma: losa, muro, zapata, columna redonda, tubo, bordillo con cuneta o escaleras.",
+   "Ingresa las dimensiones. Cada campo tiene su propia unidad, así que puedes combinar pies y pulgadas o metros y centímetros.",
+   "Agrega un porcentaje de desperdicio y elige un grado de mezcla. El volumen total, las bolsas de cemento, la arena, la grava y el agua se actualizan mientras escribes."
+  ]
+ },
+ "formulas": {
+  "h2": "Fórmulas de volumen de concreto",
+  "items": [
+   {
+    "h3": "Losa, muro y zapata",
+    "code": "volumen = largo × ancho × espesor",
+    "after": ". En un muro, usa la altura en lugar del ancho."
+   },
+   {
+    "h3": "Columna o zapata redonda",
+    "code": "volumen = π × (diámetro ÷ 2)² × altura",
+    "after": ""
+   },
+   {
+    "h3": "Losa circular o tubo",
+    "code": "volumen = π ÷ 4 × (exterior² − interior²) × largo",
+    "after": ""
+   },
+   {
+    "h3": "Bordillo con cuneta",
+    "code": "volumen = (profundidad del bordillo × altura del bordillo + ancho de la cuneta × espesor de la losa) × largo",
+    "after": ""
+   },
+   {
+    "h3": "Escaleras",
+    "code": "volumen = ancho × (huella × contrahuella × escalones × (escalones − 1) ÷ 2 + profundidad de la plataforma × contrahuella × escalones)",
+    "after": ". Esta fórmula trata las escaleras como concreto macizo desde el suelo."
+   }
+  ]
+ },
+ "mix": {
+  "h2": "Proporciones de mezcla de concreto y materiales",
+  "p": "Las proporciones son cemento : arena : grava por volumen. La calculadora multiplica el volumen húmedo por 1.54 para obtener el material seco necesario y lo reparte según la proporción.",
+  "th": [
+   "Grado",
+   "Proporción",
+   "Uso típico"
+  ],
+  "rows": [
+   [
+    "C15",
+    "1 : 2 : 4",
+    "Caminos, plantillas, rellenos no estructurales"
+   ],
+   [
+    "C20",
+    "1 : 1.5 : 3",
+    "Losas, zapatas, trabajos generales"
+   ],
+   [
+    "C25",
+    "1 : 1 : 2",
+    "Vigas, columnas, elementos reforzados"
+   ],
+   [
+    "C30",
+    "1 : 0.75 : 1.5",
+    "Pisos de uso pesado y obras estructurales"
+   ]
+  ]
+ },
+ "faq": {
+  "h2": "Preguntas frecuentes sobre el concreto",
+  "intro": "Respuestas a las preguntas más comunes sobre calculadoras de concreto y los materiales que lo componen, en lenguaje sencillo.",
+  "groups": [
+   {
+    "title": "Cálculo y pedido de concreto",
+    "items": [
+     {
+      "q": "¿Cómo calculo cuánto concreto necesito?",
+      "a": "Multiplica largo × ancho × espesor, todo en la misma unidad. Si usas pies, divide el resultado entre 27 para obtener yardas cúbicas. En metros, el resultado ya está en metros cúbicos. La <a href=\"/cubic-yards/\">calculadora de yardas cúbicas</a> lo hace por ti."
+     },
+     {
+      "q": "¿Cuánto concreto necesito para una losa de 10 × 10?",
+      "a": "Una losa de 10 pies × 10 pies con 4 in de espesor necesita unas 1.23 yardas cúbicas, es decir, unas 56 bolsas de mezcla de 80 lb. Con 6 in de espesor necesita unas 1.85 yardas cúbicas, o unas 84 bolsas. Suma 10% por desperdicio. Prueba la <a href=\"/for-slab/\">calculadora de losas</a>."
+     },
+     {
+      "q": "¿Cuántas bolsas de concreto necesito?",
+      "a": "Divide tu volumen entre lo que rinde una bolsa. Una bolsa de 80 lb rinde unos 0.6 pies cúbicos (0.022 yardas cúbicas), así que una yarda cúbica necesita unas 45 bolsas. Algunas marcas indican unas 41, por lo que conviene leer la etiqueta de la bolsa. Usa la <a href=\"/bags/\">calculadora de bolsas</a>."
+     },
+     {
+      "q": "¿Cuánto concreto extra debo pedir?",
+      "a": "Pide entre 5% y 10% extra por derrames, terreno irregular y cimbras que se abomban. Los trabajos pequeños deben llevar 10%, y algunos constructores agregan de 10% a 15% en concreto premezclado. Quedarse corto a mitad del colado es mucho peor que tener un poco de sobra."
+     },
+     {
+      "q": "¿Cuántos pies cúbicos hay en una yarda cúbica?",
+      "a": "27, porque una yarda cúbica mide 3 ft × 3 ft × 3 ft. Para pasar de pies cúbicos a yardas cúbicas, divide entre 27. Una yarda cúbica equivale a unos 0.765 metros cúbicos."
+     },
+     {
+      "q": "¿Qué es el truco del 81 para una losa de 4 pulgadas?",
+      "a": "Divide el área en pies cuadrados entre 81 para obtener yardas cúbicas. Con 200 pies cuadrados, 200 ÷ 81 da unas 2.5 yardas cúbicas. Solo funciona con losas de 4 pulgadas de espesor."
+     },
+     {
+      "q": "¿Cuánto pesa el concreto?",
+      "a": "El concreto normal pesa unas 4,000 lb por yarda cúbica (unas 2 toneladas cortas de EE. UU.), o cerca de 2,400 kg por metro cúbico. Las mezclas ligeras pesan menos. Consulta la <a href=\"/weight/\">calculadora de peso</a>."
+     },
+     {
+      "q": "¿Cuánto concreto lleva un camión?",
+      "a": "Un camión revolvedor suele llevar hasta unas 10 yardas cúbicas. Muchos proveedores cobran un cargo extra por cargas pequeñas, así que pregunta por la carga mínima antes de pedir."
+     },
+     {
+      "q": "¿Debo usar bolsas o concreto premezclado?",
+      "a": "Las bolsas sirven para trabajos pequeños, como un patio chico o una banqueta corta. Desde una yarda cúbica en adelante, un camión suele ser más rápido y da una mezcla más uniforme. Compara ambas opciones con la <a href=\"/cost/\">calculadora de costos</a>."
+     },
+     {
+      "q": "¿Cuánto concreto lleva una zapata, columna o tubo redondo?",
+      "a": "Usa π × radio × radio × profundidad. Una zapata redonda de 12 pulgadas y 42 pulgadas de profundidad necesita unos 2.75 pies cúbicos, así que 8 zapatas necesitan unos 22 pies cúbicos, o 0.81 yardas cúbicas. Mira las calculadoras de <a href=\"/round-column/\">columna redonda</a>, <a href=\"/sonotube/\">sonotubo</a> y <a href=\"/deck-footings/\">zapatas para terraza</a>."
+     },
+     {
+      "q": "¿Cuánto cemento, arena y grava necesito?",
+      "a": "Una mezcla común por volumen es 1 parte de cemento, 2 de arena y 3 de grava (1:2:3). Las mezclas pobres usan 1:2:4, y las más fuertes llevan menos arena y grava por cada parte de cemento. Define tu propia proporción en el panel de mezcla, o usa las calculadoras de <a href=\"/mix/\">mezcla</a> y <a href=\"/aggregate/\">agregados</a>."
+     },
+     {
+      "q": "¿Cómo calculo una forma irregular?",
+      "a": "Divide la forma en rectángulos, círculos o triángulos. Calcula el volumen de cada uno y suma los resultados. Agrega 10% por desperdicio al final."
+     },
+     {
+      "q": "¿Cuánto cuesta el concreto?",
+      "a": "El concreto premezclado se cobra por yarda cúbica (o metro cúbico) más el flete, y el precio cambia según el lugar y la mezcla. Escribe el precio de tu proveedor en la <a href=\"/cost/\">calculadora de costos</a> para ver el total y el precio por pie cuadrado."
+     }
+    ]
+   },
+   {
+    "title": "Qué lleva el concreto",
+    "items": [
+     {
+      "q": "¿De qué está hecho el concreto?",
+      "a": "El concreto lleva cemento, arena, grava (o piedra triturada) y agua. A veces se agregan pequeñas cantidades de otros ingredientes, llamados aditivos, para cambiar su comportamiento. El cemento y el agua forman una pasta que pega la arena y la piedra."
+     },
+     {
+      "q": "¿Cuál es la diferencia entre cemento, concreto y mortero?",
+      "a": "El cemento es un polvo fino y solo un ingrediente del concreto. El concreto es cemento más arena, grava y agua. El mortero es cemento, arena y agua sin piedras grandes, y sirve para pegar ladrillos y bloques."
+     },
+     {
+      "q": "¿Qué es la relación agua-cemento y por qué importa?",
+      "a": "Es el peso del agua dividido entre el peso del cemento. Una relación más baja da un concreto más fuerte y duradero, y demasiada agua lo hace fácil de vaciar pero más débil. Una relación de 0.45 a 0.55 es un punto de partida común. Cámbiala en la <a href=\"/mix/\">calculadora de mezcla</a>."
+     },
+     {
+      "q": "¿Qué son los aditivos?",
+      "a": "Los aditivos son ingredientes distintos del cemento, el agua y los agregados que se añaden antes o durante el mezclado. Los más comunes son los reductores de agua, los inclusores de aire, los aceleradores que adelantan el fraguado y los retardantes que lo atrasan."
+     },
+     {
+      "q": "¿Qué es el concreto con aire incluido?",
+      "a": "Tiene burbujas de aire diminutas que dejan espacio al agua cuando se congela, y así el concreto resiste los daños por congelación y deshielo. Es común en lugares fríos. Suele ser un poco menos resistente con la misma mezcla, por lo que conviene pedir al proveedor la resistencia adecuada."
+     },
+     {
+      "q": "¿Para qué sirve un plastificante?",
+      "a": "Un plastificante, o reductor de agua, hace que el concreto fluya mejor sin agregar más agua. Las versiones fuertes, llamadas superplastificantes, pueden reducir el agua necesaria entre 12% y 30%, lo que ayuda a la resistencia."
+     },
+     {
+      "q": "¿Necesito fibras en el concreto?",
+      "a": "Las fibras son pequeñas hebras de plástico o acero mezcladas con el concreto. Ayudan a controlar las grietas pequeñas por contracción. Para cargas pesadas, los constructores siguen usando varilla o malla, así que sigue tu plano o a tu ingeniero."
+     }
+    ]
+   },
+   {
+    "title": "Refuerzo, base y juntas",
+    "items": [
+     {
+      "q": "¿Necesito varilla o malla electrosoldada en una losa?",
+      "a": "El concreto resiste bien la compresión, pero poco la tensión y la flexión. El acero mantiene cerradas las grietas para que no se extiendan. Los patios y caminos ligeros pueden llevar solo malla, las cocheras y entradas suelen llevar varilla, y las losas estructurales necesitan el diseño de un ingeniero."
+     },
+     {
+      "q": "¿Es mejor la varilla o la malla electrosoldada?",
+      "a": "La varilla es más fuerte y funciona mejor en zapatas, pilas y columnas. La malla es más ligera y rápida de colocar, pero la cuadrícula debe ser pequeña y debe elevarse del suelo con soportes llamados silletas. Si no, termina en el fondo y casi no ayuda."
+     },
+     {
+      "q": "¿A qué distancia va la varilla en una losa?",
+      "a": "La varilla suele colocarse cada 12 a 18 pulgadas en ambas direcciones. Algunos códigos fijan el límite en 18 pulgadas o tres veces el espesor de la losa. Tu departamento de construcción decide, así que consulta antes de colar."
+     },
+     {
+      "q": "¿Dónde debe ir el acero dentro de la losa?",
+      "a": "Mantén el acero en la mitad o en la mitad superior de la losa, sobre silletas de unas 2 pulgadas. El acero que queda en el suelo casi no controla las grietas."
+     },
+     {
+      "q": "¿Necesito grava debajo de una losa de concreto?",
+      "a": "Sí, casi siempre. Una base de grava compactada drena el agua, apoya la losa de forma pareja y mantiene el espesor uniforme, lo que ahorra concreto. Usa al menos 4 pulgadas de piedra triturada o grava compactada. La arena sola no es una buena base. La <a href=\"/patio/\">calculadora de patios</a> suma la grava por ti."
+     },
+     {
+      "q": "¿Necesito una barrera de vapor debajo de la losa?",
+      "a": "Sí, bajo cocheras, sótanos y cualquier losa que se cubra con piso. El plástico detiene la humedad del suelo para que no suba al concreto. Usa plástico de 6 mil o más grueso, traslapa las uniones 6 pulgadas y séllalas con cinta. Las losas exteriores normalmente no la necesitan."
+     },
+     {
+      "q": "¿Cada cuánto van las juntas de control?",
+      "a": "Una regla común es separarlas de 2 a 3 veces el espesor de la losa en pies, o sea de 8 a 12 pies para una losa de 4 pulgadas. Córtalas a una cuarta parte del espesor y procura que los paños sean casi cuadrados. Las calculadoras de <a href=\"/sidewalk/\">banquetas</a> y <a href=\"/patio/\">patios</a> muestran la distribución."
+     },
+     {
+      "q": "¿Cuál es la diferencia entre juntas de control y de expansión?",
+      "a": "Una junta de control es un corte poco profundo que le indica a la losa dónde agrietarse. Una junta de expansión, o de aislamiento, es una separación de espesor completo, rellena de material blando, donde la losa toca muros, columnas o zapatas para que se muevan por separado."
+     }
+    ]
+   },
+   {
+    "title": "Resistencia, curado y acabado",
+    "items": [
+     {
+      "q": "¿Qué resistencia en PSI necesito para una entrada o losa?",
+      "a": "La mayoría de las losas y entradas de casas usan de 3,000 a 4,000 psi. Usa 4,000 psi o más para vehículos pesados o climas con heladas. Más alto no siempre es mejor: puede ser más difícil de trabajar, y la colocación y el curado importan igual."
+     },
+     {
+      "q": "¿Cuánto tarda en curar el concreto?",
+      "a": "El concreto sigue ganando resistencia durante semanas. Puedes caminar sobre él después de 1 a 2 días, manejar sobre él después de unos 7 días y esperar la resistencia total a los 28 días. Mantenlo húmedo o cubierto durante los primeros 3 a 7 días."
+     },
+     {
+      "q": "¿Por qué es tan importante el curado?",
+      "a": "El curado mantiene húmedo el concreto mientras endurece. Un mal curado puede dejar la superficie mucho más débil que la mezcla que pagaste. Cúbrelo con plástico, rocía un compuesto de curado o mantenlo mojado."
+     },
+     {
+      "q": "¿Puedo agregar agua para que el concreto sea más fácil de trabajar?",
+      "a": "No. El exceso de agua debilita el concreto, sobre todo en la superficie. Pide a tu proveedor un plastificante, o usa las herramientas adecuadas para colocarlo y acabarlo."
+     },
+     {
+      "q": "¿Cuándo puedo sellar el concreto?",
+      "a": "Espera unos 30 días y aplica un sellador penetrante (silano o siloxano) para frenar el agua y la sal. Evita las sales descongelantes durante el primer invierno."
+     },
+     {
+      "q": "¿Por qué se agrieta el concreto y se puede evitar?",
+      "a": "El concreto se contrae al secarse, así que algunas grietas son normales. Puedes reducirlas con una relación agua-cemento baja, una base bien compactada, juntas de control y buen curado."
+     },
+     {
+      "q": "¿Qué espesor debe tener una losa de concreto?",
+      "a": "Para caminos, patios y cocheras de autos, 4 pulgadas es lo habitual. Usa de 5 a 6 pulgadas para camiones y cargas pesadas. Las losas más gruesas necesitan más concreto, así que compáralas en las calculadoras de <a href=\"/for-slab/\">losas</a>, <a href=\"/driveway/\">entradas</a> y <a href=\"/for-garage/\">cocheras</a>."
+     }
+    ]
+   }
+  ]
+ }
+}

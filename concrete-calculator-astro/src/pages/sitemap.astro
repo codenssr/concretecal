@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import data from '../data/pages.json';
+import { translated } from '../i18n/index.js';
+import { localePath } from '../i18n/locales.js';
+const statics = data.pages.filter((p) => p.kind === 'static');
+const crumbs = [{ name: 'concrete calculator', path: '/' }, { name: 'Sitemap', path: '/sitemap/' }];
+---
+<Base title="Sitemap | concrete calculator" description="Every page of concrete calculator in one list: calculators, company pages, legal pages and translated home pages."
+  path="/sitemap/" crumbs={crumbs} graphName="Sitemap" page="sitemap">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="/">concrete calculator</a> › Sitemap</nav>
+  <header><h1>Sitemap</h1></header>
+  <article class="seo">
+    <h2>Home</h2>
+    <nav aria-label="Home pages">
+      <a href="/">concrete calculator</a>
+      {translated.map((l) => <a href={localePath(l.code, '/')} lang={l.code} hreflang={l.code}>{l.native}</a>)}
+    </nav>
+    {data.groups.map((g) => (
+      <>
+        <h2>{g.title}</h2>
+        <nav aria-label={g.title}>{g.links.map((l) => <a href={`/${l.slug}/`}>{l.label}</a>)}</nav>
+      </>
+    ))}
+    <h2>Company and legal</h2>
+    <nav aria-label="Company and legal">{statics.map((s) => <a href={`/${s.slug}/`}>{s.h1}</a>)}</nav>
+  </article>
+</Base>

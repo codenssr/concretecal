@@ -1,0 +1,283 @@
+{
+ "meta": {
+  "title": "Calcolatore di calcestruzzo: volume, sacchi e costo",
+  "description": "Calcolatore di calcestruzzo gratuito per solette, fondazioni, muri e scale. Ottieni volume, sacchi di cemento, sabbia, ghiaia e acqua con anteprima."
+ },
+ "h1": "Calcolatore di calcestruzzo",
+ "header": {
+  "calculators": "Calcolatori",
+  "about": "Chi siamo",
+  "contact": "Contatti",
+  "theme": "Tema",
+  "themeLabel": "Passa dal tema chiaro a quello scuro"
+ },
+ "footer": {
+  "tagline": "Calcolatori di calcestruzzo gratuiti per solette, fondazioni, muri, scale e altro. I risultati sono stime per la pianificazione.",
+  "calculators": "Calcolatori",
+  "company": "Azienda",
+  "legal": "Note legali",
+  "language": "Lingua",
+  "allCalculators": "Tutti i calcolatori",
+  "about": "Chi siamo",
+  "contact": "Contattaci",
+  "privacy": "Informativa sulla privacy",
+  "terms": "Termini e condizioni",
+  "disclaimer": "Esclusione di responsabilità",
+  "cookies": "Informativa sui cookie",
+  "sitemap": "Mappa del sito",
+  "copyright": "© 2026 concrete calculator. Tutti i diritti riservati. Conferma le quantità con il tuo fornitore o ingegnere prima di ordinare o gettare."
+ },
+ "dir": {
+  "title": "Calcolatori di calcestruzzo",
+  "groups": [
+   "Calcolatori di base",
+   "Calcolatori per applicazione",
+   "Calcolatori per forma",
+   "Calcolatori di materiali"
+  ]
+ },
+ "jump": {
+  "label": "In questa pagina",
+  "items": [
+   "Come funziona",
+   "Formule del volume",
+   "Rapporti di miscela",
+   "Domande frequenti"
+  ]
+ },
+ "how": {
+  "h2": "Come funziona il calcolatore di calcestruzzo",
+  "steps": [
+   "Scegli la forma: soletta, muro, plinto, colonna rotonda, tubo, cordolo con canaletta o scala.",
+   "Inserisci le dimensioni. Ogni campo ha la sua unità, quindi puoi mescolare piedi e pollici oppure metri e centimetri.",
+   "Aggiungi una percentuale di scarto e scegli una classe di miscela. Il volume totale, i sacchi di cemento, la sabbia, la ghiaia e l'acqua si aggiornano mentre scrivi."
+  ]
+ },
+ "formulas": {
+  "h2": "Formule del volume del calcestruzzo",
+  "items": [
+   {
+    "h3": "Soletta, muro e plinto",
+    "code": "volume = lunghezza × larghezza × spessore",
+    "after": ". Per un muro, usa l'altezza al posto della larghezza."
+   },
+   {
+    "h3": "Colonna o plinto rotondo",
+    "code": "volume = π × (diametro ÷ 2)² × altezza",
+    "after": ""
+   },
+   {
+    "h3": "Soletta circolare o tubo",
+    "code": "volume = π ÷ 4 × (esterno² − interno²) × lunghezza",
+    "after": ""
+   },
+   {
+    "h3": "Cordolo con canaletta",
+    "code": "volume = (profondità del cordolo × altezza del cordolo + larghezza della canaletta × spessore della soletta) × lunghezza",
+    "after": ""
+   },
+   {
+    "h3": "Scale",
+    "code": "volume = larghezza × (pedata × alzata × gradini × (gradini − 1) ÷ 2 + profondità del pianerottolo × alzata × gradini)",
+    "after": ". Questa formula tratta la scala come calcestruzzo pieno dal terreno."
+   }
+  ]
+ },
+ "mix": {
+  "h2": "Rapporti di miscela e materiali",
+  "p": "I rapporti sono cemento : sabbia : ghiaia in volume. Il calcolatore moltiplica il volume umido per 1,54 per ottenere il materiale secco necessario, poi lo divide secondo il rapporto.",
+  "th": [
+   "Classe",
+   "Rapporto",
+   "Uso tipico"
+  ],
+  "rows": [
+   [
+    "C15",
+    "1 : 2 : 4",
+    "Percorsi, magroni, riempimenti non strutturali"
+   ],
+   [
+    "C20",
+    "1 : 1,5 : 3",
+    "Solette, plinti, lavori generali"
+   ],
+   [
+    "C25",
+    "1 : 1 : 2",
+    "Travi, colonne, elementi armati"
+   ],
+   [
+    "C30",
+    "1 : 0,75 : 1,5",
+    "Pavimenti per carichi pesanti e opere strutturali"
+   ]
+  ]
+ },
+ "faq": {
+  "h2": "Domande frequenti sul calcestruzzo",
+  "intro": "Risposte alle domande più comuni sui calcolatori di calcestruzzo e sui materiali che lo compongono, in un linguaggio semplice.",
+  "groups": [
+   {
+    "title": "Calcolare e ordinare il calcestruzzo",
+    "items": [
+     {
+      "q": "Come calcolo quanto calcestruzzo mi serve?",
+      "a": "Moltiplica lunghezza × larghezza × spessore, tutto nella stessa unità. Se usi i piedi, dividi il risultato per 27 per ottenere yard cubi. In metri, il risultato è già in metri cubi. Il <a href=\"/cubic-yards/\">calcolatore di yard cubi</a> lo fa per te."
+     },
+     {
+      "q": "Quanto calcestruzzo serve per una platea di 10 × 10?",
+      "a": "Una platea di 10 ft × 10 ft spessa 4 in richiede circa 1,23 yard cubi, cioè circa 56 sacchi di miscela da 80 lb. Con 6 in di spessore servono circa 1,85 yard cubi, ovvero circa 84 sacchi. Aggiungi il 10% di scarto. Prova il <a href=\"/for-slab/\">calcolatore per solette</a>."
+     },
+     {
+      "q": "Quanti sacchi di calcestruzzo mi servono?",
+      "a": "Dividi il volume per la resa di un sacco. Un sacco da 80 lb rende circa 0,6 piedi cubi (0,022 yard cubi), quindi uno yard cubo richiede circa 45 sacchi. Alcune marche indicano circa 41, perciò leggi l'etichetta del sacco. Usa il <a href=\"/bags/\">calcolatore di sacchi</a>."
+     },
+     {
+      "q": "Quanto calcestruzzo in più devo ordinare?",
+      "a": "Ordina dal 5% al 10% in più per versamenti, terreno irregolare e casseri che si gonfiano. I lavori piccoli vogliono il 10%, e alcuni muratori aggiungono dal 10% al 15% per il calcestruzzo preconfezionato. Restare senza a metà getto è molto peggio che avanzarne un po'."
+     },
+     {
+      "q": "Quanti piedi cubi ci sono in uno yard cubo?",
+      "a": "27, perché uno yard cubo misura 3 ft × 3 ft × 3 ft. Per passare da piedi cubi a yard cubi, dividi per 27. Uno yard cubo equivale a circa 0,765 metri cubi."
+     },
+     {
+      "q": "Cos'è il trucco dell'81 per una soletta da 4 pollici?",
+      "a": "Dividi la superficie in piedi quadrati per 81 per ottenere yard cubi. Per 200 sq ft, 200 ÷ 81 dà circa 2,5 yard cubi. Il trucco vale solo per solette spesse 4 pollici."
+     },
+     {
+      "q": "Quanto pesa il calcestruzzo?",
+      "a": "Il calcestruzzo normale pesa circa 4.000 lb per yard cubo (circa 2 tonnellate US), ovvero circa 2.400 kg per metro cubo. Le miscele leggere pesano meno. Vedi il <a href=\"/weight/\">calcolatore del peso</a>."
+     },
+     {
+      "q": "Quanto calcestruzzo porta un'autobetoniera?",
+      "a": "Un'autobetoniera porta in genere fino a circa 10 yard cubi. Molti fornitori applicano un supplemento per i carichi piccoli, perciò chiedi il carico minimo prima di ordinare."
+     },
+     {
+      "q": "Meglio i sacchi o il calcestruzzo preconfezionato?",
+      "a": "I sacchi vanno bene per lavori piccoli, come un piccolo patio o un breve marciapiede. Da circa uno yard cubo in su, l'autobetoniera è di solito più veloce e dà una miscela più uniforme. Confronta le due opzioni con il <a href=\"/cost/\">calcolatore dei costi</a>."
+     },
+     {
+      "q": "Quanto calcestruzzo serve per un plinto tondo, un pilastro o un tubo?",
+      "a": "Usa π × raggio × raggio × profondità. Un plinto tondo da 12 pollici e profondo 42 pollici richiede circa 2,75 piedi cubi, quindi 8 plinti richiedono circa 22 piedi cubi, ovvero 0,81 yard cubi. Vedi i calcolatori per <a href=\"/round-column/\">pilastro rotondo</a>, <a href=\"/sonotube/\">Sonotube</a> e <a href=\"/deck-footings/\">plinti per terrazza</a>."
+     },
+     {
+      "q": "Quanto cemento, sabbia e ghiaia mi servono?",
+      "a": "Una miscela comune in volume è 1 parte di cemento, 2 di sabbia e 3 di ghiaia (1:2:3). Le miscele magre usano 1:2:4, e quelle più forti hanno meno sabbia e ghiaia per ogni parte di cemento. Imposta il tuo rapporto nel pannello della miscela o usa i calcolatori di <a href=\"/mix/\">miscela</a> e <a href=\"/aggregate/\">inerti</a>."
+     },
+     {
+      "q": "Come calcolo una forma irregolare?",
+      "a": "Dividi la forma in rettangoli, cerchi o triangoli. Calcola ogni volume e somma i risultati. Aggiungi il 10% di scarto alla fine."
+     },
+     {
+      "q": "Quanto costa il calcestruzzo?",
+      "a": "Il calcestruzzo preconfezionato si paga per yard cubo (o metro cubo) più la consegna, e il prezzo cambia con il luogo e la miscela. Inserisci il prezzo del tuo fornitore nel <a href=\"/cost/\">calcolatore dei costi</a> per vedere il totale e il prezzo per piede quadrato."
+     }
+    ]
+   },
+   {
+    "title": "Cosa c'è nel calcestruzzo",
+    "items": [
+     {
+      "q": "Di cosa è fatto il calcestruzzo?",
+      "a": "Il calcestruzzo è fatto di cemento, sabbia, ghiaia (o pietrisco) e acqua. A volte si aggiungono piccole quantità di altri ingredienti, gli additivi, per cambiarne il comportamento. Cemento e acqua formano una pasta che lega sabbia e pietre."
+     },
+     {
+      "q": "Qual è la differenza tra cemento, calcestruzzo e malta?",
+      "a": "Il cemento è una polvere fine e solo uno degli ingredienti del calcestruzzo. Il calcestruzzo è cemento con sabbia, ghiaia e acqua. La malta è cemento, sabbia e acqua senza pietre grosse, e serve a legare mattoni e blocchi."
+     },
+     {
+      "q": "Cos'è il rapporto acqua/cemento e perché conta?",
+      "a": "È il peso dell'acqua diviso per il peso del cemento. Un rapporto più basso dà un calcestruzzo più forte e durevole, e troppa acqua lo rende facile da gettare ma più debole. Un rapporto da 0,45 a 0,55 è un punto di partenza comune. Cambialo nel <a href=\"/mix/\">calcolatore della miscela</a>."
+     },
+     {
+      "q": "Cosa sono gli additivi?",
+      "a": "Gli additivi sono ingredienti diversi da cemento, acqua e inerti, aggiunti prima o durante l'impasto. I più comuni sono i riduttori d'acqua, gli aeranti, gli acceleranti che anticipano la presa e i ritardanti che la ritardano."
+     },
+     {
+      "q": "Cos'è il calcestruzzo aerato?",
+      "a": "Contiene minuscole bolle d'aria che lasciano spazio all'acqua che gela, così resiste ai danni da gelo e disgelo. È comune nelle zone fredde. A parità di miscela è di solito un po' meno resistente, perciò chiedi al fornitore la resistenza giusta."
+     },
+     {
+      "q": "A cosa serve un fluidificante?",
+      "a": "Un fluidificante, o riduttore d'acqua, rende il calcestruzzo più scorrevole senza aggiungere acqua. Le versioni forti, i superfluidificanti, possono ridurre l'acqua necessaria di circa il 12–30%, il che aiuta la resistenza."
+     },
+     {
+      "q": "Servono le fibre nel calcestruzzo?",
+      "a": "Le fibre sono piccoli fili di plastica o acciaio mescolati nel calcestruzzo. Aiutano a limitare le piccole fessure da ritiro. Per carichi pesanti, i muratori usano ancora barre o rete, perciò segui il tuo progetto o il tuo ingegnere."
+     }
+    ]
+   },
+   {
+    "title": "Armatura, base e giunti",
+    "items": [
+     {
+      "q": "Servono barre d'armatura o rete elettrosaldata in una soletta?",
+      "a": "Il calcestruzzo resiste bene alla compressione, ma poco a trazione e flessione. L'acciaio tiene chiuse le fessure perché non si allarghino. Patii e vialetti leggeri possono usare solo rete, passi carrabili e pavimenti di garage usano spesso barre, e le solette strutturali richiedono il progetto di un ingegnere."
+     },
+     {
+      "q": "Meglio barre d'armatura o rete elettrosaldata?",
+      "a": "Le barre sono più resistenti e funzionano meglio in plinti, pilastri e colonne. La rete è più leggera e rapida da posare, ma la maglia deve essere fitta e va sollevata dal terreno con distanziatori detti sedie. Altrimenti finisce sul fondo e serve poco."
+     },
+     {
+      "q": "Che distanza ci deve essere tra le barre in una soletta?",
+      "a": "Le barre sono spesso posate ogni 12–18 pollici nelle due direzioni. Alcune norme fissano il limite a 18 pollici o a tre volte lo spessore della soletta. Decide l'ufficio tecnico comunale, perciò verifica prima di gettare."
+     },
+     {
+      "q": "Dove deve stare l'acciaio nella soletta?",
+      "a": "Tieni l'acciaio a metà o nella metà superiore della soletta, su distanziatori alti circa 2 pollici. L'acciaio appoggiato a terra controlla pochissimo le fessure."
+     },
+     {
+      "q": "Serve ghiaia sotto una soletta di calcestruzzo?",
+      "a": "Sì, quasi sempre. Uno strato di ghiaia compattata drena l'acqua, sostiene la soletta in modo uniforme e mantiene lo spessore costante, risparmiando calcestruzzo. Usa almeno 4 pollici di pietrisco o ghiaia compattata. La sabbia da sola non è una buona base. Il <a href=\"/patio/\">calcolatore per patio</a> aggiunge la ghiaia per te."
+     },
+     {
+      "q": "Serve una barriera al vapore sotto la soletta?",
+      "a": "Sì, sotto garage, seminterrati e ogni soletta coperta da pavimentazione. Il telo di plastica impedisce all'umidità del terreno di salire nel calcestruzzo. Usa un telo da 6 mil o più spesso, sovrapponi i giunti di 6 pollici e sigillali con nastro. Le solette esterne di solito non ne hanno bisogno."
+     },
+     {
+      "q": "Ogni quanto vanno i giunti di controllo?",
+      "a": "Una regola comune è distanziarli da 2 a 3 volte lo spessore della soletta in piedi, cioè 8–12 ft per una soletta da 4 pollici. Tagliali a un quarto dello spessore e mantieni i pannelli quasi quadrati. I calcolatori per <a href=\"/sidewalk/\">marciapiede</a> e <a href=\"/patio/\">patio</a> mostrano la disposizione."
+     },
+     {
+      "q": "Che differenza c'è tra giunti di controllo e giunti di dilatazione?",
+      "a": "Un giunto di controllo è un taglio poco profondo che indica alla soletta dove fessurarsi. Un giunto di dilatazione, o di isolamento, è uno spazio a tutto spessore, riempito con materiale morbido, dove la soletta tocca muri, colonne o plinti, così si muovono separatamente."
+     }
+    ]
+   },
+   {
+    "title": "Resistenza, maturazione e finitura",
+    "items": [
+     {
+      "q": "Che resistenza in PSI mi serve per un passo carraio o una soletta?",
+      "a": "La maggior parte di solette e passi carrabili domestici usa 3.000–4.000 psi. Scegli 4.000 psi o più per veicoli pesanti o zone con gelo. Più alto non è sempre meglio: può essere più difficile da lavorare, e posa e maturazione contano altrettanto."
+     },
+     {
+      "q": "Quanto tempo ci mette il calcestruzzo a maturare?",
+      "a": "Il calcestruzzo continua a guadagnare resistenza per settimane. Puoi camminarci dopo 1–2 giorni, guidarci sopra dopo circa 7 giorni e aspettarti la resistenza piena a 28 giorni. Tienilo umido o coperto per i primi 3–7 giorni."
+     },
+     {
+      "q": "Perché la maturazione è così importante?",
+      "a": "La maturazione tiene umido il calcestruzzo mentre indurisce. Una cattiva maturazione può lasciare la superficie molto più debole della miscela che hai pagato. Coprilo con un telo, spruzza un prodotto di curing o tienilo bagnato."
+     },
+     {
+      "q": "Posso aggiungere acqua per lavorare meglio il calcestruzzo?",
+      "a": "No. L'acqua in eccesso indebolisce il calcestruzzo, soprattutto in superficie. Chiedi al fornitore un fluidificante, oppure usa gli attrezzi giusti per posarlo e finirlo."
+     },
+     {
+      "q": "Quando posso sigillare il calcestruzzo?",
+      "a": "Aspetta circa 30 giorni, poi applica un sigillante penetrante (silano o silossano) per bloccare acqua e sale. Evita i sali antighiaccio durante il primo inverno."
+     },
+     {
+      "q": "Perché il calcestruzzo si fessura, e si può evitare?",
+      "a": "Il calcestruzzo si ritira mentre asciuga, quindi alcune fessure sono normali. Puoi ridurle con un basso rapporto acqua/cemento, una base ben compattata, giunti di controllo e una buona maturazione."
+     },
+     {
+      "q": "Che spessore deve avere una soletta di calcestruzzo?",
+      "a": "4 pollici sono lo standard per vialetti, patii e garage per auto. Usa 5–6 pollici per camion e carichi pesanti. Le solette più spesse richiedono più calcestruzzo, perciò confrontale nei calcolatori per <a href=\"/for-slab/\">soletta</a>, <a href=\"/driveway/\">passo carraio</a> e <a href=\"/for-garage/\">garage</a>."
+     }
+    ]
+   }
+  ]
+ }
+}

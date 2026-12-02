@@ -1,0 +1,82 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import site from '../data/site.json';
+import { DEFAULT_LOCALE, localeMeta, localePath } from '../i18n/locales.js';
+import { enabled, getUi } from '../i18n/index.js';
+import { buildGraph, metaDesc } from '../lib/schema.js';
+
+const {
+  title, description, path = Astro.url.pathname, locale = DEFAULT_LOCALE, ui = getUi(DEFAULT_LOCALE),
+  pageType = 'WebPage', crumbs = [], faq = [], app = null, contactPoint = false, page = '',
+  hreflang = false, noindex = false, graphName,
+} = Astro.props;
+
+const origin = new URL(Astro.site).origin;
+const meta = localeMeta(locale);
+const abs = (p) => new URL(p, Astro.site).href;
+const url = abs(path);
+const desc = metaDesc(description);
+const image = origin + site.ogImage.path;
+const alts = hreflang ? enabled.map((l) => ({ code: l.code, href: abs(localePath(l.code, '/')) })) : [];
+const ogAlt = hreflang ? enabled.filter((l) => l.code !== locale).map((l) => l.og) : [];
+const robots = noindex ? 'noindex,follow' : 'index,follow,max-image-preview:large';
+const home = abs(localePath(locale, '/'));
+const graph = buildGraph({
+  site, origin, tag: locale, url, path, type: pageType, name: graphName || title, description: desc,
+  crumbs: crumbs.map((c) => ({ name: c.name, url: abs(c.path) })),
+  nav: [
+    { name: ui.header.calculators, url: home },
+    { name: ui.header.about, url: abs('/about/') },
+    { name: ui.header.contact, url: abs('/contact/') },
+  ],
+  faq, app, contactPoint,
+});
+---
+<!doctype html>
+<html lang={locale} dir={meta.dir}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title}</title>
+    <meta name="description" content={desc} />
+    <meta name="robots" content={robots} />
+    <meta name="googlebot" content={robots} />
+    {site.verification.google && <meta name="google-site-verification" content={site.verification.google} />}
+    {site.verification.bing && <meta name="msvalidate.01" content={site.verification.bing} />}
+    {site.verification.yandex && <meta name="yandex-verification" content={site.verification.yandex} />}
+    <link rel="canonical" href={url} />
+    {alts.map((a) => <link rel="alternate" hreflang={a.code} href={a.href} />)}
+    {alts.length > 0 && <link rel="alternate" hreflang="x-default" href={abs('/')} />}
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={desc} />
+    <meta property="og:url" content={url} />
+    <meta property="og:locale" content={meta.og} />
+    {ogAlt.map((o) => <meta property="og:locale:alternate" content={o} />)}
+    <meta property="og:image" content={image} />
+    <meta property="og:image:width" content={String(site.ogImage.width)} />
+    <meta property="og:image:height" content={String(site.ogImage.height)} />
+    <meta property="og:image:alt" content={site.ogImage.alt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={desc} />
+    <meta name="twitter:image" content={image} />
+    <script is:inline>try{var t=localStorage.getItem('cc-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(graph)} />
+  </head>
+  <body data-page={page}>
+    <div class="wrap">
+      <Header locale={locale} ui={ui} />
+      <slot />
+    </div>
+    <Footer locale={locale} ui={ui} langs={enabled} />
+    <script>
+      import '../scripts/calculator.js';
+    </script>
+  </body>
+</html>

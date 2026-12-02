@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import ToolApp from './ToolApp.astro';
+import HomeContent from './HomeContent.astro';
+import data from '../data/pages.json';
+import { getUi } from '../i18n/index.js';
+import { localePath } from '../i18n/locales.js';
+const { locale = 'en' } = Astro.props;
+const ui = getUi(locale);
+const faq = ui.faq.groups.flatMap((g) => g.items.map((i) => ({ q: i.q, a: i.a })));
+---
+<Base locale={locale} ui={ui} path={localePath(locale, '/')} title={ui.meta.title} description={ui.meta.description}
+  graphName={ui.h1} faq={faq} app={{ name: ui.h1, description: ui.meta.description }} hreflang={true} page="">
+  <header><h1>{ui.h1}</h1></header>
+  {locale === 'en' ? <ToolApp /> : <div lang="en" dir="ltr"><ToolApp /></div>}
+  <section class="seo" id="dir">
+    <h2>{ui.dir.title}</h2>
+    {data.groups.map((g, i) => (
+      <>
+        <h3>{ui.dir.groups[i]}</h3>
+        <nav aria-label={ui.dir.groups[i]}>
+          {g.links.map((l) => <a href={`/${l.slug}/`} lang="en">{l.label}</a>)}
+        </nav>
+      </>
+    ))}
+  </section>
+  <article class="seo" id="homeseo"><HomeContent ui={ui} /></article>
+</Base>

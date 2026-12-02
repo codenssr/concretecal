@@ -1,0 +1,48 @@
+---
+const { ui } = Astro.props;
+---
+<nav aria-label={ui.jump.label}>
+  <a href="#how-to">{ui.jump.items[0]}</a>
+  <a href="#formulas">{ui.jump.items[1]}</a>
+  <a href="#mix-ratios">{ui.jump.items[2]}</a>
+  <a href="#faq">{ui.jump.items[3]}</a>
+</nav>
+
+<section id="how-to">
+  <h2>{ui.how.h2}</h2>
+  <ol>{ui.how.steps.map((s) => <li>{s}</li>)}</ol>
+</section>
+
+<section id="formulas">
+  <h2>{ui.formulas.h2}</h2>
+  {ui.formulas.items.map((f) => (
+    <>
+      <h3>{f.h3}</h3>
+      <p><code>{f.code}</code>{f.after}</p>
+    </>
+  ))}
+</section>
+
+<section id="mix-ratios">
+  <h2>{ui.mix.h2}</h2>
+  <p>{ui.mix.p}</p>
+  <div class="tw">
+    <table>
+      <thead><tr>{ui.mix.th.map((h) => <th>{h}</th>)}</tr></thead>
+      <tbody>{ui.mix.rows.map((r) => <tr>{r.map((c, i) => <td dir={i < 2 ? 'ltr' : undefined}>{c}</td>)}</tr>)}</tbody>
+    </table>
+  </div>
+</section>
+
+<section id="faq" class="faqs">
+  <h2>{ui.faq.h2}</h2>
+  <p>{ui.faq.intro}</p>
+  {ui.faq.groups.map((g) => (
+    <>
+      <h2>{g.title}</h2>
+      {g.items.map((it) => (
+        <details><summary><h3>{it.q}</h3></summary><p set:html={it.a} /></details>
+      ))}
+    </>
+  ))}
+</section>

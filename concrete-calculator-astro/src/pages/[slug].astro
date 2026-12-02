@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import ToolApp from '../components/ToolApp.astro';
+import data from '../data/pages.json';
+
+export function getStaticPaths() {
+  return data.pages.map((p) => ({ params: { slug: p.slug }, props: { p } }));
+}
+
+const { p } = Astro.props;
+const isTool = p.kind === 'tool';
+const faqNode = p.ld?.['@graph']?.find((n) => n['@type'] === 'FAQPage');
+const faq = (faqNode?.mainEntity ?? []).map((q) => ({ q: q.name, a: q.acceptedAnswer.text }));
+const type = p.slug === 'about' ? 'AboutPage' : p.slug === 'contact' ? 'ContactPage' : 'WebPage';
+const crumbs = [{ name: 'concrete calculator', path: '/' }, { name: p.h1, path: `/${p.slug}/` }];
+---
+<Base title={p.title} description={p.description} path={`/${p.slug}/`} pageType={type} graphName={p.h1}
+  crumbs={crumbs} faq={faq} contactPoint={p.slug === 'contact'}
+  app={isTool ? { name: p.h1, description: p.description } : null} page={p.slug}>
+  <nav class="crumb" aria-label="Breadcrumb"><a href="/">concrete calculator</a> › {p.h1}</nav>
+  <header><h1>{p.h1}</h1></header>
+  {isTool && <ToolApp sub />}
+  <article class="seo" set:html={p.html} />
+</Base>

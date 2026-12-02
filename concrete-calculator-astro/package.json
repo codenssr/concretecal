@@ -1,0 +1,17 @@
+{
+  "name": "concrete-calculator",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "gen": "node scripts/generate-data.mjs",
+    "dev": "astro dev",
+    "build": "npm run gen && npm run check && astro build",
+    "preview": "astro preview",
+    "check": "node scripts/check-i18n.mjs"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.6",
+    "astro": "^7.4.13"
+  }
+}

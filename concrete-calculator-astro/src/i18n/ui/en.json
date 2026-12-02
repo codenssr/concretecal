@@ -1,0 +1,283 @@
+{
+ "meta": {
+  "title": "concrete calculator",
+  "description": "Free concrete calculator for slabs, footings, walls, stairs and more. Get volume, cement bags, sand, stone and water with a live preview."
+ },
+ "h1": "concrete calculator",
+ "header": {
+  "calculators": "Calculators",
+  "about": "About",
+  "contact": "Contact",
+  "theme": "Theme",
+  "themeLabel": "Switch light or dark theme"
+ },
+ "footer": {
+  "tagline": "Free concrete calculators for slabs, footings, walls, stairs and more. Results are estimates for planning.",
+  "calculators": "Calculators",
+  "company": "Company",
+  "legal": "Legal",
+  "language": "Language",
+  "allCalculators": "All calculators",
+  "about": "About us",
+  "contact": "Contact us",
+  "privacy": "Privacy policy",
+  "terms": "Terms and conditions",
+  "disclaimer": "Disclaimer",
+  "cookies": "Cookie policy",
+  "sitemap": "Sitemap",
+  "copyright": "© 2026 concrete calculator. All rights reserved. Confirm quantities with your supplier or engineer before you order or pour."
+ },
+ "dir": {
+  "title": "Concrete calculators",
+  "groups": [
+   "Core calculators",
+   "Application calculators",
+   "Shape calculators",
+   "Material calculators"
+  ]
+ },
+ "jump": {
+  "label": "On this page",
+  "items": [
+   "How it works",
+   "Volume formulas",
+   "Mix ratios",
+   "FAQ"
+  ]
+ },
+ "how": {
+  "h2": "How concrete calculator works",
+  "steps": [
+   "Choose the shape: slab, wall, footing, round column, tube, curb and gutter, or stairs.",
+   "Enter the dimensions. Each field has its own unit, so you can mix feet and inches or metres and centimetres.",
+   "Add a waste allowance and pick a mix grade. The total volume, cement bags, sand, stone and water update as you type."
+  ]
+ },
+ "formulas": {
+  "h2": "Concrete volume formulas",
+  "items": [
+   {
+    "h3": "Slab, wall and footing",
+    "code": "volume = length × width × thickness",
+    "after": ". For a wall, use height in place of width."
+   },
+   {
+    "h3": "Round column or footing",
+    "code": "volume = π × (diameter ÷ 2)² × height",
+    "after": ""
+   },
+   {
+    "h3": "Circular slab or tube",
+    "code": "volume = π ÷ 4 × (outer² − inner²) × length",
+    "after": ""
+   },
+   {
+    "h3": "Curb and gutter",
+    "code": "volume = (curb depth × curb height + gutter width × flag thickness) × length",
+    "after": ""
+   },
+   {
+    "h3": "Stairs",
+    "code": "volume = width × (run × rise × risers × (risers − 1) ÷ 2 + platform depth × rise × risers)",
+    "after": ". This treats the stairs as solid concrete from the ground up."
+   }
+  ]
+ },
+ "mix": {
+  "h2": "Concrete mix ratios and materials",
+  "p": "Ratios are cement : sand : stone by volume. The calculator multiplies wet volume by 1.54 to get the dry material needed, then splits it by the ratio.",
+  "th": [
+   "Grade",
+   "Ratio",
+   "Typical use"
+  ],
+  "rows": [
+   [
+    "C15",
+    "1 : 2 : 4",
+    "Paths, blinding, non-structural fill"
+   ],
+   [
+    "C20",
+    "1 : 1.5 : 3",
+    "Slabs, footings, general work"
+   ],
+   [
+    "C25",
+    "1 : 1 : 2",
+    "Beams, columns, reinforced members"
+   ],
+   [
+    "C30",
+    "1 : 0.75 : 1.5",
+    "Heavy-duty floors and structural work"
+   ]
+  ]
+ },
+ "faq": {
+  "h2": "Concrete FAQs",
+  "intro": "Answers to the questions people ask most about concrete calculators and the materials that go into concrete, in plain English.",
+  "groups": [
+   {
+    "title": "Calculating and ordering concrete",
+    "items": [
+     {
+      "q": "How do I calculate how much concrete I need?",
+      "a": "Multiply length × width × thickness, all in the same unit. If you use feet, divide the answer by 27 to get cubic yards. In metres the answer is already in cubic metres. The <a href=\"/cubic-yards/\">cubic yards calculator</a> does it for you."
+     },
+     {
+      "q": "How much concrete do I need for a 10 × 10 slab?",
+      "a": "A 10 ft × 10 ft slab that is 4 in thick needs about 1.23 cubic yards, which is about 56 bags of 80 lb mix. At 6 in thick it needs about 1.85 cubic yards, or about 84 bags. Add 10% for waste. Try the <a href=\"/for-slab/\">slab calculator</a>."
+     },
+     {
+      "q": "How many bags of concrete do I need?",
+      "a": "Divide your volume by what one bag makes. An 80 lb bag makes about 0.6 cubic feet (0.022 cubic yards), so a cubic yard needs about 45 bags. Some brands say about 41, so check the bag label. Use the <a href=\"/bags/\">bags calculator</a>."
+     },
+     {
+      "q": "How much extra concrete should I order?",
+      "a": "Order 5–10% extra for spills, uneven ground and forms that bulge. Small jobs should use 10%, and some builders add 10–15% for ready-mix. Running short in the middle of a pour is much worse than having a little left over."
+     },
+     {
+      "q": "How many cubic feet are in a cubic yard?",
+      "a": "27, because a cubic yard is 3 ft × 3 ft × 3 ft. To change cubic feet to cubic yards, divide by 27. One cubic yard is about 0.765 cubic metres."
+     },
+     {
+      "q": "What is the 81 trick for a 4-inch slab?",
+      "a": "Divide the area in square feet by 81 to get cubic yards. For 200 sq ft, 200 ÷ 81 is about 2.5 cubic yards. It only works for slabs that are 4 inches thick."
+     },
+     {
+      "q": "How much does concrete weigh?",
+      "a": "Normal concrete weighs about 4,000 lb per cubic yard (about 2 US tons), or roughly 2,400 kg per cubic metre. Lightweight mixes weigh less. See the <a href=\"/weight/\">weight calculator</a>."
+     },
+     {
+      "q": "How much concrete does a truck carry?",
+      "a": "A mixer truck usually holds up to about 10 cubic yards. Many suppliers charge extra for small loads, so ask about minimum loads before you order."
+     },
+     {
+      "q": "Should I use bags or ready-mix?",
+      "a": "Bags suit small jobs, such as a small patio or a short sidewalk. For about a cubic yard or more, a truck is usually faster and gives a more even mix. Compare both with the <a href=\"/cost/\">cost calculator</a>."
+     },
+     {
+      "q": "How much concrete goes in a round footing, column or tube?",
+      "a": "Use π × radius × radius × depth. A 12-inch round footing that is 42 inches deep needs about 2.75 cubic feet, so 8 of them need about 22 cubic feet, or 0.81 cubic yards. See the <a href=\"/round-column/\">round column</a>, <a href=\"/sonotube/\">sonotube</a> and <a href=\"/deck-footings/\">deck footings</a> calculators."
+     },
+     {
+      "q": "How much cement, sand and gravel do I need?",
+      "a": "A common mix by volume is 1 part cement, 2 parts sand and 3 parts gravel (1:2:3). Lean mixes use 1:2:4, and stronger mixes use less sand and gravel for each part of cement. Set your own ratio in the mix panel, or use the <a href=\"/mix/\">mix</a> and <a href=\"/aggregate/\">aggregate</a> calculators."
+     },
+     {
+      "q": "How do I work out an irregular shape?",
+      "a": "Break the shape into rectangles, circles or triangles. Work out each volume, then add them together. Add 10% for waste at the end."
+     },
+     {
+      "q": "How much does concrete cost?",
+      "a": "Ready-mix is priced per cubic yard (or cubic metre) plus delivery, and prices change by place and mix. Enter your supplier’s price in the <a href=\"/cost/\">cost calculator</a> to see the total and the price per square foot."
+     }
+    ]
+   },
+   {
+    "title": "What goes into concrete",
+    "items": [
+     {
+      "q": "What is concrete made of?",
+      "a": "Concrete is cement, sand, gravel (or crushed stone) and water. Sometimes small amounts of other ingredients, called admixtures, are added to change how it behaves. The cement and water form a paste that glues the sand and stone together."
+     },
+     {
+      "q": "What is the difference between cement, concrete and mortar?",
+      "a": "Cement is a fine powder and only one ingredient of concrete. Concrete is cement plus sand, gravel and water. Mortar is cement, sand and water without large stones, and it is used to stick bricks and blocks together."
+     },
+     {
+      "q": "What is the water-cement ratio and why does it matter?",
+      "a": "It is the weight of water divided by the weight of cement. A lower ratio gives stronger, longer-lasting concrete, and too much water makes it easy to pour but weaker. A ratio of about 0.45–0.55 is a common starting point. Change it in the <a href=\"/mix/\">mix calculator</a>."
+     },
+     {
+      "q": "What are admixtures?",
+      "a": "Admixtures are ingredients other than cement, water and aggregate that are added before or during mixing. Common ones are water reducers, air-entraining agents, accelerators that speed up setting and retarders that slow it down."
+     },
+     {
+      "q": "What is air-entrained concrete?",
+      "a": "It has tiny air bubbles that give freezing water room to expand, so the concrete resists freeze-thaw damage. It is common in cold places. It is usually a little weaker for the same mix, so ask your supplier for the right strength."
+     },
+     {
+      "q": "What does a plasticizer do?",
+      "a": "A plasticizer, or water reducer, makes concrete flow more easily without adding extra water. Strong versions, called superplasticizers, can cut the water needed by about 12–30%, which helps strength."
+     },
+     {
+      "q": "Do I need fibers in concrete?",
+      "a": "Fibers are small strands of plastic or steel mixed into the concrete. They help control small shrinkage cracks. For heavy loads, builders still use rebar or mesh, so follow your plan or engineer."
+     }
+    ]
+   },
+   {
+    "title": "Reinforcement, base and joints",
+    "items": [
+     {
+      "q": "Do I need rebar or wire mesh in a slab?",
+      "a": "Concrete is strong when squeezed but weak when pulled or bent. Steel holds cracks tight so they do not spread. Light patios and paths may only need mesh, driveways and garage floors often use rebar, and structural slabs need an engineer’s design."
+     },
+     {
+      "q": "Is rebar or wire mesh better?",
+      "a": "Rebar is stronger and works best in footings, piers and columns. Mesh is lighter and faster to lay, but the grid must be small and it must be lifted off the ground on supports called chairs. Otherwise it ends up at the bottom and does very little."
+     },
+     {
+      "q": "How far apart should rebar be in a slab?",
+      "a": "Rebar is often placed 12–18 inches apart in both directions. Some codes set the limit at 18 inches or three times the slab thickness. Your local building department decides, so check before you pour."
+     },
+     {
+      "q": "Where should the steel sit in the slab?",
+      "a": "Keep the steel in the middle or upper half of the slab, held up on chairs about 2 inches high. Steel lying on the ground does very little to control cracks."
+     },
+     {
+      "q": "Do I need gravel under a concrete slab?",
+      "a": "Yes, nearly always. A compacted gravel base drains water, supports the slab evenly and keeps the thickness uniform, which saves concrete. Use at least 4 inches of compacted crushed stone or gravel. Sand alone is not a good base. The <a href=\"/patio/\">patio calculator</a> adds the gravel for you."
+     },
+     {
+      "q": "Do I need a vapor barrier under a slab?",
+      "a": "Yes under garage floors, basements and any slab that will be covered by flooring. Plastic sheeting stops ground moisture rising into the concrete. Use 6-mil or thicker plastic, overlap the seams by 6 inches and tape them. Outdoor slabs usually do not need one."
+     },
+     {
+      "q": "How far apart should control joints be?",
+      "a": "A common rule is to space them 2–3 times the slab thickness in feet, so 8–12 ft for a 4-inch slab. Cut them about one quarter of the slab depth, and keep the panels close to square. The <a href=\"/sidewalk/\">sidewalk</a> and <a href=\"/patio/\">patio</a> calculators show the layout."
+     },
+     {
+      "q": "What is the difference between control joints and expansion joints?",
+      "a": "A control joint is a shallow cut that tells the slab where to crack. An expansion, or isolation, joint is a full-depth gap filled with soft material where the slab meets walls, columns or footings, so they can move separately."
+     }
+    ]
+   },
+   {
+    "title": "Strength, curing and finishing",
+    "items": [
+     {
+      "q": "What PSI concrete do I need for a driveway or slab?",
+      "a": "Most home slabs and driveways use 3,000–4,000 psi. Use 4,000 psi or more for heavy vehicles or places with freezing weather. Higher is not always better: it can be harder to work, and good placing and curing matter as much."
+     },
+     {
+      "q": "How long does concrete take to cure?",
+      "a": "Concrete keeps getting stronger for weeks. Walk on it after 1–2 days, drive on it after about 7 days, and expect full strength at about 28 days. Keep it damp or covered for the first 3–7 days."
+     },
+     {
+      "q": "Why is curing so important?",
+      "a": "Curing keeps the concrete moist while it hardens. Poor curing can leave the top surface much weaker than the mix you paid for. Cover it with plastic, spray on a curing compound, or keep it wet."
+     },
+     {
+      "q": "Can I add water to make concrete easier to work?",
+      "a": "No. Extra water weakens concrete, especially at the surface. Ask your supplier for a plasticizer instead, or use the right tools to place and finish it."
+     },
+     {
+      "q": "When can I seal concrete?",
+      "a": "Wait about 30 days, then use a penetrating sealer (silane or siloxane) to keep out water and salt. Avoid de-icing salts during the first winter."
+     },
+     {
+      "q": "Why does concrete crack, and can I stop it?",
+      "a": "Concrete shrinks as it dries, so some cracks are normal. You can reduce them with a low water-cement ratio, a well-compacted base, control joints and good curing."
+     },
+     {
+      "q": "How thick should a concrete slab be?",
+      "a": "4 inches is standard for paths, patios and car garages. Use 5–6 inches for trucks and heavy loads. Thicker slabs need more concrete, so compare them in the <a href=\"/for-slab/\">slab</a>, <a href=\"/driveway/\">driveway</a> and <a href=\"/for-garage/\">garage</a> calculators."
+     }
+    ]
+   }
+  ]
+ }
+}

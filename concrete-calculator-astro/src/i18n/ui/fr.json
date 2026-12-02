@@ -1,0 +1,283 @@
+{
+ "meta": {
+  "title": "Calculateur de béton : volume, sacs et coût",
+  "description": "Calculateur de béton gratuit pour dalles, semelles, murs et escaliers. Obtenez volume, sacs de ciment, sable, gravier et eau avec un aperçu en direct."
+ },
+ "h1": "Calculateur de béton",
+ "header": {
+  "calculators": "Calculateurs",
+  "about": "À propos",
+  "contact": "Contact",
+  "theme": "Thème",
+  "themeLabel": "Passer du thème clair au thème sombre"
+ },
+ "footer": {
+  "tagline": "Calculateurs de béton gratuits pour dalles, semelles, murs, escaliers et plus. Les résultats sont des estimations pour planifier.",
+  "calculators": "Calculateurs",
+  "company": "Entreprise",
+  "legal": "Mentions légales",
+  "language": "Langue",
+  "allCalculators": "Tous les calculateurs",
+  "about": "À propos de nous",
+  "contact": "Nous contacter",
+  "privacy": "Politique de confidentialité",
+  "terms": "Conditions générales",
+  "disclaimer": "Avertissement",
+  "cookies": "Politique de cookies",
+  "sitemap": "Plan du site",
+  "copyright": "© 2026 concrete calculator. Tous droits réservés. Confirmez les quantités avec votre fournisseur ou votre ingénieur avant de commander ou de couler le béton."
+ },
+ "dir": {
+  "title": "Calculateurs de béton",
+  "groups": [
+   "Calculateurs de base",
+   "Calculateurs par application",
+   "Calculateurs par forme",
+   "Calculateurs de matériaux"
+  ]
+ },
+ "jump": {
+  "label": "Sur cette page",
+  "items": [
+   "Fonctionnement",
+   "Formules de volume",
+   "Dosages du béton",
+   "FAQ"
+  ]
+ },
+ "how": {
+  "h2": "Comment fonctionne le calculateur de béton",
+  "steps": [
+   "Choisissez la forme : dalle, mur, semelle, poteau rond, tube, bordure avec caniveau ou escalier.",
+   "Saisissez les dimensions. Chaque champ a sa propre unité : vous pouvez mélanger pieds et pouces, ou mètres et centimètres.",
+   "Ajoutez une marge de perte et choisissez une classe de béton. Le volume total, les sacs de ciment, le sable, le gravier et l'eau se mettent à jour pendant la saisie."
+  ]
+ },
+ "formulas": {
+  "h2": "Formules de volume du béton",
+  "items": [
+   {
+    "h3": "Dalle, mur et semelle",
+    "code": "volume = longueur × largeur × épaisseur",
+    "after": ". Pour un mur, utilisez la hauteur à la place de la largeur."
+   },
+   {
+    "h3": "Poteau ou semelle ronde",
+    "code": "volume = π × (diamètre ÷ 2)² × hauteur",
+    "after": ""
+   },
+   {
+    "h3": "Dalle circulaire ou tube",
+    "code": "volume = π ÷ 4 × (extérieur² − intérieur²) × longueur",
+    "after": ""
+   },
+   {
+    "h3": "Bordure avec caniveau",
+    "code": "volume = (profondeur de la bordure × hauteur de la bordure + largeur du caniveau × épaisseur de la dalle) × longueur",
+    "after": ""
+   },
+   {
+    "h3": "Escaliers",
+    "code": "volume = largeur × (giron × hauteur de marche × marches × (marches − 1) ÷ 2 + profondeur du palier × hauteur de marche × marches)",
+    "after": ". Cette formule traite l'escalier comme un bloc de béton plein depuis le sol."
+   }
+  ]
+ },
+ "mix": {
+  "h2": "Dosages du béton et matériaux",
+  "p": "Les dosages sont exprimés en ciment : sable : gravier, en volume. Le calculateur multiplie le volume humide par 1,54 pour obtenir le volume de matériaux secs, puis le répartit selon le dosage.",
+  "th": [
+   "Classe",
+   "Dosage",
+   "Usage courant"
+  ],
+  "rows": [
+   [
+    "C15",
+    "1 : 2 : 4",
+    "Chemins, béton de propreté, remblais non structurels"
+   ],
+   [
+    "C20",
+    "1 : 1,5 : 3",
+    "Dalles, semelles, travaux courants"
+   ],
+   [
+    "C25",
+    "1 : 1 : 2",
+    "Poutres, poteaux, éléments armés"
+   ],
+   [
+    "C30",
+    "1 : 0,75 : 1,5",
+    "Sols très sollicités et ouvrages structurels"
+   ]
+  ]
+ },
+ "faq": {
+  "h2": "FAQ sur le béton",
+  "intro": "Réponses aux questions les plus fréquentes sur les calculateurs de béton et les matériaux qui le composent, en langage simple.",
+  "groups": [
+   {
+    "title": "Calculer et commander le béton",
+    "items": [
+     {
+      "q": "Comment calculer la quantité de béton nécessaire ?",
+      "a": "Multipliez longueur × largeur × épaisseur, dans la même unité. En pieds, divisez le résultat par 27 pour obtenir des yards cubes. En mètres, le résultat est déjà en mètres cubes. Le <a href=\"/cubic-yards/\">calculateur de yards cubes</a> le fait pour vous."
+     },
+     {
+      "q": "Quelle quantité de béton pour une dalle de 10 × 10 ?",
+      "a": "Une dalle de 10 pi × 10 pi de 4 po d'épaisseur demande environ 1,23 yard cube, soit environ 56 sacs de 80 lb. À 6 po d'épaisseur, il faut environ 1,85 yard cube, soit environ 84 sacs. Ajoutez 10 % pour les pertes. Essayez le <a href=\"/for-slab/\">calculateur de dalle</a>."
+     },
+     {
+      "q": "Combien de sacs de béton faut-il ?",
+      "a": "Divisez votre volume par le rendement d'un sac. Un sac de 80 lb donne environ 0,6 pied cube (0,022 yard cube), donc un yard cube demande environ 45 sacs. Certaines marques indiquent environ 41 : lisez l'étiquette du sac. Utilisez le <a href=\"/bags/\">calculateur de sacs</a>."
+     },
+     {
+      "q": "Quelle marge de béton faut-il commander en plus ?",
+      "a": "Commandez 5 à 10 % de plus pour les éclaboussures, le terrain irrégulier et les coffrages qui se déforment. Pour les petits travaux, prévoyez 10 %, et certains maçons ajoutent 10 à 15 % pour du béton prêt à l'emploi. Manquer de béton en plein coulage est bien pire qu'en avoir un peu en trop."
+     },
+     {
+      "q": "Combien y a-t-il de pieds cubes dans un yard cube ?",
+      "a": "27, car un yard cube mesure 3 pi × 3 pi × 3 pi. Pour passer des pieds cubes aux yards cubes, divisez par 27. Un yard cube vaut environ 0,765 mètre cube."
+     },
+     {
+      "q": "Qu'est-ce que l'astuce du 81 pour une dalle de 4 pouces ?",
+      "a": "Divisez la surface en pieds carrés par 81 pour obtenir des yards cubes. Pour 200 pi², 200 ÷ 81 donne environ 2,5 yards cubes. L'astuce ne marche que pour une dalle de 4 pouces d'épaisseur."
+     },
+     {
+      "q": "Combien pèse le béton ?",
+      "a": "Le béton normal pèse environ 4 000 lb par yard cube (environ 2 tonnes US), soit près de 2 400 kg par mètre cube. Les bétons légers pèsent moins. Voir le <a href=\"/weight/\">calculateur de poids</a>."
+     },
+     {
+      "q": "Combien de béton un camion peut-il transporter ?",
+      "a": "Un camion malaxeur transporte en général jusqu'à environ 10 yards cubes. Beaucoup de fournisseurs facturent un supplément pour les petites livraisons : demandez la charge minimale avant de commander."
+     },
+     {
+      "q": "Faut-il choisir des sacs ou du béton prêt à l'emploi ?",
+      "a": "Les sacs conviennent aux petits chantiers, comme une petite terrasse ou un court trottoir. À partir d'un yard cube environ, un camion est en général plus rapide et donne un mélange plus régulier. Comparez les deux avec le <a href=\"/cost/\">calculateur de coût</a>."
+     },
+     {
+      "q": "Quelle quantité de béton pour une semelle, un poteau ou un tube rond ?",
+      "a": "Utilisez π × rayon × rayon × profondeur. Une semelle ronde de 12 pouces et de 42 pouces de profondeur demande environ 2,75 pieds cubes : 8 semelles demandent donc environ 22 pieds cubes, soit 0,81 yard cube. Voir les calculateurs de <a href=\"/round-column/\">poteau rond</a>, de <a href=\"/sonotube/\">tube Sonotube</a> et de <a href=\"/deck-footings/\">plots de terrasse</a>."
+     },
+     {
+      "q": "Combien de ciment, de sable et de gravier faut-il ?",
+      "a": "Un dosage courant en volume est 1 part de ciment, 2 de sable et 3 de gravier (1:2:3). Les dosages maigres sont 1:2:4, et les dosages plus forts utilisent moins de sable et de gravier pour chaque part de ciment. Réglez votre propre dosage dans le panneau du mélange, ou utilisez les calculateurs de <a href=\"/mix/\">mélange</a> et de <a href=\"/aggregate/\">granulats</a>."
+     },
+     {
+      "q": "Comment calculer une forme irrégulière ?",
+      "a": "Découpez la forme en rectangles, en cercles ou en triangles. Calculez chaque volume, puis additionnez-les. Ajoutez 10 % de pertes à la fin."
+     },
+     {
+      "q": "Combien coûte le béton ?",
+      "a": "Le béton prêt à l'emploi se vend au yard cube (ou au mètre cube) plus la livraison, et le prix varie selon le lieu et le dosage. Saisissez le prix de votre fournisseur dans le <a href=\"/cost/\">calculateur de coût</a> pour voir le total et le prix par pied carré."
+     }
+    ]
+   },
+   {
+    "title": "Ce que contient le béton",
+    "items": [
+     {
+      "q": "De quoi est fait le béton ?",
+      "a": "Le béton est fait de ciment, de sable, de gravier (ou de pierre concassée) et d'eau. On ajoute parfois de petites quantités d'autres ingrédients, les adjuvants, pour modifier son comportement. Le ciment et l'eau forment une pâte qui colle le sable et les pierres."
+     },
+     {
+      "q": "Quelle est la différence entre ciment, béton et mortier ?",
+      "a": "Le ciment est une poudre fine et un seul des ingrédients du béton. Le béton est du ciment avec du sable, du gravier et de l'eau. Le mortier est du ciment, du sable et de l'eau sans gros cailloux, utilisé pour lier les briques et les parpaings."
+     },
+     {
+      "q": "Qu'est-ce que le rapport eau/ciment et pourquoi compte-t-il ?",
+      "a": "C'est le poids de l'eau divisé par le poids du ciment. Un rapport plus bas donne un béton plus résistant et plus durable, et trop d'eau rend le béton facile à couler mais plus faible. Un rapport de 0,45 à 0,55 est un point de départ courant. Modifiez-le dans le <a href=\"/mix/\">calculateur de mélange</a>."
+     },
+     {
+      "q": "Qu'est-ce que les adjuvants ?",
+      "a": "Les adjuvants sont des ingrédients autres que le ciment, l'eau et les granulats, ajoutés avant ou pendant le malaxage. Les plus courants sont les réducteurs d'eau, les entraîneurs d'air, les accélérateurs qui avancent la prise et les retardateurs qui la retardent."
+     },
+     {
+      "q": "Qu'est-ce que le béton à air entraîné ?",
+      "a": "Il contient de minuscules bulles d'air qui laissent de la place à l'eau qui gèle, ce qui protège le béton des dégâts du gel et du dégel. Il est courant dans les régions froides. Il est en général un peu moins résistant pour le même dosage : demandez à votre fournisseur la résistance adaptée."
+     },
+     {
+      "q": "À quoi sert un plastifiant ?",
+      "a": "Un plastifiant, ou réducteur d'eau, rend le béton plus fluide sans ajouter d'eau. Les versions fortes, les superplastifiants, peuvent réduire l'eau nécessaire d'environ 12 à 30 %, ce qui aide la résistance."
+     },
+     {
+      "q": "Ai-je besoin de fibres dans le béton ?",
+      "a": "Les fibres sont de petits brins de plastique ou d'acier mélangés au béton. Elles aident à limiter les petites fissures de retrait. Pour les charges lourdes, les maçons utilisent toujours des armatures ou du treillis : suivez votre plan ou votre ingénieur."
+     }
+    ]
+   },
+   {
+    "title": "Armatures, fondation et joints",
+    "items": [
+     {
+      "q": "Faut-il des armatures ou du treillis soudé dans une dalle ?",
+      "a": "Le béton résiste bien à la compression, mais mal à la traction et à la flexion. L'acier maintient les fissures fermées pour qu'elles ne s'étendent pas. Les terrasses et chemins légers peuvent se contenter de treillis, les allées et les sols de garage utilisent souvent des armatures, et les dalles structurelles demandent le calcul d'un ingénieur."
+     },
+     {
+      "q": "Vaut-il mieux utiliser des armatures ou du treillis soudé ?",
+      "a": "Les armatures sont plus résistantes et conviennent mieux aux semelles, aux piliers et aux poteaux. Le treillis est plus léger et plus rapide à poser, mais sa maille doit être serrée et il doit être surélevé sur des cales appelées chaises. Sinon, il finit au fond et sert très peu."
+     },
+     {
+      "q": "Quel est l'écartement des armatures dans une dalle ?",
+      "a": "Les armatures sont souvent posées tous les 12 à 18 pouces dans les deux sens. Certains codes fixent la limite à 18 pouces ou à trois fois l'épaisseur de la dalle. Votre service d'urbanisme décide : vérifiez avant de couler."
+     },
+     {
+      "q": "Où l'acier doit-il se trouver dans la dalle ?",
+      "a": "Placez l'acier au milieu ou dans la moitié haute de la dalle, sur des chaises d'environ 2 pouces. Un acier posé au sol contrôle très peu les fissures."
+     },
+     {
+      "q": "Faut-il du gravier sous une dalle de béton ?",
+      "a": "Oui, presque toujours. Une couche de gravier compactée évacue l'eau, soutient la dalle de façon régulière et garde l'épaisseur uniforme, ce qui économise du béton. Prévoyez au moins 4 pouces de pierre concassée ou de gravier compacté. Le sable seul n'est pas une bonne base. Le <a href=\"/patio/\">calculateur de terrasse</a> ajoute le gravier pour vous."
+     },
+     {
+      "q": "Faut-il un pare-vapeur sous la dalle ?",
+      "a": "Oui sous les garages, les sous-sols et toute dalle recouverte d'un revêtement. Le film plastique empêche l'humidité du sol de monter dans le béton. Utilisez un film de 6 mils ou plus épais, avec 6 pouces de recouvrement aux joints, collés au ruban. Les dalles extérieures n'en ont généralement pas besoin."
+     },
+     {
+      "q": "Quel est l'espacement des joints de retrait ?",
+      "a": "Une règle courante est de les espacer de 2 à 3 fois l'épaisseur de la dalle en pieds, soit 8 à 12 pieds pour une dalle de 4 pouces. Sciez-les au quart de l'épaisseur et gardez des panneaux presque carrés. Les calculateurs de <a href=\"/sidewalk/\">trottoir</a> et de <a href=\"/patio/\">terrasse</a> montrent le tracé."
+     },
+     {
+      "q": "Quelle est la différence entre joint de retrait et joint de dilatation ?",
+      "a": "Un joint de retrait est une entaille peu profonde qui indique à la dalle où se fissurer. Un joint de dilatation, ou d'isolation, est un vide sur toute l'épaisseur, rempli d'un matériau souple, là où la dalle touche des murs, des poteaux ou des semelles, pour qu'ils bougent séparément."
+     }
+    ]
+   },
+   {
+    "title": "Résistance, cure et finition",
+    "items": [
+     {
+      "q": "Quelle résistance en PSI pour une allée ou une dalle ?",
+      "a": "La plupart des dalles et allées de maison utilisent 3 000 à 4 000 psi. Choisissez 4 000 psi ou plus pour les véhicules lourds ou les régions de gel. Plus haut n'est pas toujours mieux : le béton peut être plus difficile à travailler, et la mise en place et la cure comptent autant."
+     },
+     {
+      "q": "Combien de temps le béton met-il à durcir ?",
+      "a": "Le béton gagne en résistance pendant des semaines. On peut marcher dessus après 1 à 2 jours, rouler dessus après environ 7 jours, et la résistance complète arrive à 28 jours. Gardez-le humide ou couvert pendant les 3 à 7 premiers jours."
+     },
+     {
+      "q": "Pourquoi la cure est-elle si importante ?",
+      "a": "La cure garde le béton humide pendant qu'il durcit. Une mauvaise cure peut laisser la surface bien plus faible que le béton commandé. Couvrez-le d'un film plastique, pulvérisez un produit de cure ou gardez-le mouillé."
+     },
+     {
+      "q": "Puis-je ajouter de l'eau pour faciliter le travail du béton ?",
+      "a": "Non. L'excès d'eau affaiblit le béton, surtout en surface. Demandez plutôt un plastifiant à votre fournisseur, ou utilisez les bons outils pour le mettre en place et le finir."
+     },
+     {
+      "q": "Quand puis-je sceller le béton ?",
+      "a": "Attendez environ 30 jours, puis appliquez un produit d'imprégnation (silane ou siloxane) pour bloquer l'eau et le sel. Évitez les sels de déneigement durant le premier hiver."
+     },
+     {
+      "q": "Pourquoi le béton se fissure-t-il, et peut-on l'éviter ?",
+      "a": "Le béton se rétracte en séchant : quelques fissures sont donc normales. Vous pouvez les réduire avec un faible rapport eau/ciment, une base bien compactée, des joints de retrait et une bonne cure."
+     },
+     {
+      "q": "Quelle épaisseur pour une dalle de béton ?",
+      "a": "4 pouces est la norme pour les chemins, les terrasses et les garages de voitures. Prévoyez 5 à 6 pouces pour les camions et les charges lourdes. Une dalle plus épaisse demande plus de béton : comparez dans les calculateurs de <a href=\"/for-slab/\">dalle</a>, d'<a href=\"/driveway/\">allée</a> et de <a href=\"/for-garage/\">garage</a>."
+     }
+    ]
+   }
+  ]
+ }
+}

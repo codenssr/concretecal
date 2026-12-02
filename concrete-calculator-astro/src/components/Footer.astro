@@ -1,0 +1,41 @@
+---
+import { localePath } from '../i18n/locales.js';
+const { locale = 'en', ui, langs = [] } = Astro.props;
+const f = ui.footer;
+const home = localePath(locale, '/');
+const calcs = [['/for-slab/', 'Slab'], ['/cubic-yards/', 'Cubic yards'], ['/bags/', 'Bags'], ['/cost/', 'Cost'], ['/driveway/', 'Driveway']];
+---
+<footer class="foot">
+  <div class="fgrid">
+    <div><div class="fh">concrete calculator</div><p>{f.tagline}</p></div>
+    <div>
+      <div class="fh">{f.calculators}</div>
+      {calcs.map(([href, label]) => <a href={href}>{label}</a>)}
+      <a href={home}>{f.allCalculators}</a>
+    </div>
+    <div>
+      <div class="fh">{f.company}</div>
+      <a href="/about/">{f.about}</a>
+      <a href="/contact/">{f.contact}</a>
+      <a href="/sitemap/">{f.sitemap}</a>
+    </div>
+    <div>
+      <div class="fh">{f.legal}</div>
+      <a href="/privacy-policy/">{f.privacy}</a>
+      <a href="/terms-and-conditions/">{f.terms}</a>
+      <a href="/disclaimer/">{f.disclaimer}</a>
+      <a href="/cookie-policy/">{f.cookies}</a>
+    </div>
+  </div>
+  {langs.length > 1 && (
+    <div class="flang">
+      <div class="fh">{f.language}</div>
+      <div class="langs">
+        {langs.map((l) => (
+          <a href={localePath(l.code, '/')} lang={l.code} hreflang={l.code} aria-current={l.code === locale ? 'true' : undefined}>{l.native}</a>
+        ))}
+      </div>
+    </div>
+  )}
+  <div class="fcopy">{f.copyright}</div>
+</footer>

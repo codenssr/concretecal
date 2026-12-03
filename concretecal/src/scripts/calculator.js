@@ -513,7 +513,7 @@ resetUnits();
 const SLUG={};Object.entries(MODES).forEach(([k,m])=>{if(m.page)SLUG[m.slug]=k});
 const links=ex=>Object.values(MODES).filter(x=>x.page&&x!==ex).map(x=>`<a href="#${x.slug}">${cap(x.kw)}</a>`).join('');
 const GRP=[['Core calculators',['concrete calculator for slab','concrete calculator cubic yards','concrete calculator bags','concrete calculator volume','concrete calculator cost','concrete calculator for footings','concrete calculator driveway','concrete calculator sonotube','concrete calculator for post holes','concrete calculator weight']],['Application calculators',['concrete calculator for walls','concrete calculator block fill','concrete calculator stairs','concrete calculator patio','concrete calculator retaining wall','concrete calculator trench','concrete calculator sidewalk','concrete calculator ramp','concrete calculator curb and gutter','concrete calculator for garage','concrete calculator piers','concrete calculator deck footings']],['Shape calculators',['concrete calculator circle','concrete calculator triangle','concrete calculator trapezoid','concrete calculator cone','concrete calculator octagon','concrete calculator irregular shapes','l-shape concrete calculator','concrete calculator column','concrete calculator cylinder','concrete calculator round column']],['Material calculators',['concrete calculator mix','concrete calculator aggregate']]];
-const FORM_ENDPOINT='',CONTACT='concretecal@gmail.com',UPD='November 23, 2026';
+const FORM_ENDPOINT='https://api.web3forms.com/submit',CONTACT='concretecal@gmail.com',UPD='November 23, 2026';
 const STATIC={
 'about':{t:'About us',d:'concrete calculator holds 34 free calculators that turn a few measurements into the concrete, cement, sand, stone and water a job needs.',h:`
 <h2>Why this site exists</h2>
@@ -551,7 +551,7 @@ const STATIC={
 <p>We read every message. Use the form below or email us directly at <a href="mailto:${CONTACT}">${CONTACT}</a>. We aim to reply within a few working days.</p>
 <h2>You can contact us about</h2><ul><li>A mistake in a calculator or an answer</li><li>A calculator you would like us to add</li><li>Privacy questions or requests</li><li>Advertising or partnership enquiries</li></ul>
 <h2>Send a message</h2>
-<form id="cf" class="cform" data-endpoint="${FORM_ENDPOINT}"><label>Your name<input name="n" required></label><label>Your email<input name="e" type="email" required></label><label>Message<textarea name="m" rows="5" required></textarea></label><button type="submit" class="cbtn">Send message</button></form>
+<form id="cf" class="cform" action="${FORM_ENDPOINT}" method="POST" data-endpoint="${FORM_ENDPOINT}"><input type="hidden" name="access_key" value="f486f7a1-3766-4d03-827d-0465e2a2e3bb"><label>Your name<input name="n" required></label><label>Your email<input name="e" type="email" required></label><label>Message<textarea name="m" rows="5" required></textarea></label><button type="submit" class="cbtn">Send message</button></form>
 <p id="cfs" class="note" role="status" aria-live="polite"></p>
 <p class="note">If sending fails, email <a href="mailto:${CONTACT}">${CONTACT}</a>. Please do not send passwords or payment details.</p>`},
 'privacy-policy':{t:'Privacy policy',d:'What concrete calculator collects, what stays on your device, and how cookies and Google advertising work.',h:`

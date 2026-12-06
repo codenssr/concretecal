@@ -63,6 +63,7 @@ function calc(){
 }
 function update(){
   const r=calc(),m=MODES[st.mode],imp=st.sys==='ft',v=r.v;
+  $('mixwarning').hidden=!(location.pathname||'').match(/\/mix\/?$/);
   if(m.t==='box')tgt.g=m.map.map(i=>v[i]);
   else if(m.t==='col')tgt.g=[v[0]/2,v[1]];
   else if(m.t==='tube')tgt.g=[v[0]/2,Math.min(v[1],v[0]*.98)/2,v[2]];
@@ -311,9 +312,9 @@ sub('concrete calculator cylinder',{t:'none',noviz:NV,f:[['Radius',.15,.05,.75,'
  out:(r,v)=>{const[a,k]=A2(),R=v[0],h=v[1],q=st.qty;cards([[vv(r.tot),'concrete'],[fmt(2*Math.PI*R*h*k*q,2)+a,'side area for formwork','var(--accent)'],[fmt(2*Math.PI*R*R*k*q,2)+a,'top and bottom area','var(--sand)'],[lb(2*Math.PI*R,0),'circumference','var(--agg)']])}});
 sub('concrete calculator mix',{t:'none',noviz:0,f:[[()=>st.sys==='ft'?'Volume (yd³)':'Volume (m³)',1,.1,60,'P']],
  vol:v=>st.sys==='ft'?v[0]/YD3:v[0],
- d:'Enter the volume of concrete you need and choose the mix grade. The jar shows how much cement, sand and stone go in, with the water on top.',
+ d:'Enter the volume of concrete you need and choose illustrative nominal mix proportions. The results show how much cement, sand and stone go in, with the water on top. These ratios do not guarantee a particular concrete strength or grade.',
  fm:'dry volume = wet volume × 1.54, split by the mix ratio',
- q:[['What is the 1:2:4 concrete mix?','It is one part cement, two parts sand and four parts stone by volume, a lean mix for paths and non-structural work. Stronger mixes use less sand and stone per part of cement.']],
+ q:[['What is the 1:2:4 concrete mix?','It is one part cement, two parts sand and four parts stone by volume. It is an illustrative nominal proportion for estimation, not a guarantee of a particular concrete strength or grade.']],
  scene:r=>{const g=r.g,S=r.sum,H=250,ha=H*g.a/S,hs=H*g.s/S,hc=H*g.c/S;
   return `<rect x="200" y="${40+H-ha}" width="160" height="${ha}" fill="var(--agg)"/><rect x="200" y="${40+H-ha-hs}" width="160" height="${hs}" fill="var(--sand)"/><rect x="200" y="40" width="160" height="${hc}" fill="var(--cement)"/><rect x="200" y="40" width="160" height="${H}" rx="10" fill="none" stroke="var(--edge)" stroke-width="2.5"/>`+txt(375,40+hc/2+5,'Cement '+fmt(r.cem)+' kg','start')+txt(375,40+hc+hs/2+5,'Sand '+fmt(r.sand)+' kg','start')+txt(375,40+H-ha/2+5,'Stone '+fmt(r.agg)+' kg','start')+txt(280,26,'+ '+fmt(r.wat)+' L water ('+g.wc+' water-cement ratio)')}});
 sub('concrete calculator aggregate',{t:'box',map:[0,1,2],noviz:NV,f:[...BOX,['Aggregate size',1550,0,0,'O',[['10 mm · 1,600 kg/m³',1600],['20 mm · 1,550 kg/m³',1550],['40 mm · 1,500 kg/m³',1500]]],['Sand moisture (%)',5,0,25,'P']],
@@ -629,7 +630,7 @@ document.addEventListener('submit',e=>{if(e.target.id!=='cf')return;e.preventDef
   if(!ep){s.textContent='Opening your email app…';mail();return}
   s.textContent='Sending…';fetch(ep,{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)}).then(r=>{if(!r.ok)throw new Error('failed');f.reset();s.textContent='Thank you. Your message was sent.'}).catch(()=>{s.textContent='Sending failed. Email us at '+CONTACT+'.'})});
 const BAN=[[/\bbecause\b/g,'as'],[/\bBecause\b/g,'As'],[/ also /g,' '],[/\bAlso,? /g,''],[/\balthough\b/g,'though'],[/\bdue to\b/g,'from'],[/\bdespite\b/g,'with'],[/\bspecifically,? /g,''],[/\bAdditionally,? /g,''],[/\bFurthermore,? /g,''],[/\bessentially /g,''],[/\bultimately,? /g,''],[/\bmight\b/g,'can'],[/\b(crucial|essential|vital)\b/g,'key']];
-const clean=t=>BAN.reduce((s,[a,b])=>s.replace(a,b),t);
+const clean=t=>BAN.reduce((s,[a,b])=>s.replace(a,b),t).replace(/it reads 1 inputs/g,'it reads one input').replace(/1 fields:/g,'1 field:').replace(/Mix ratio /g,'Nominal mix proportion ').replace(/With a C20 mix \(1 : 1\.5 : 3\)/g,'With an illustrative nominal 1 : 1.5 : 3 mix').replace(/1:2:4 \(C15\) suits paths and non-structural work\./g,'1:2:4 is an illustrative nominal proportion for paths and non-structural work, not a guaranteed grade.').replace(/1:1\.5:3 \(C20\) is a good general mix for slabs and footings/g,'1:1.5:3 is an illustrative nominal proportion for general estimation on slabs and footings').replace(/1:1:2 \(C25\) suits reinforced beams and columns/g,'1:1:2 is an illustrative nominal proportion for general estimation on beams and columns').replace(/Lean mixes such as 1:2:4 suit paths and blinding, while richer mixes such as 1:1:2 suit beams and columns\./g,'Nominal proportions such as 1:2:4 and 1:1:2 are illustrative estimates only.').replace(/ The American Concrete Institute \(ACI\).*?behind these assumptions\./g,'').replace(/<th>Volume \([^<]+<\/th><th>m[^<]+<\/th>/,'<th>Input volume</th><th>Concrete volume (m³)</th>').replace(/lists the concrete volume for 6 values of [^,]+, from [^<]+ to [^<]+/,'lists six input volumes; the concrete volume column matches each input and excludes waste');
 function withDefaults(k,fn,mod){
   const sv={q:st.qty,w:st.waste,g:st.grade,c:st.cust,m:st.mode,v:st.vals[k]};
   Object.assign(st,{qty:1,waste:5,grade:1,cust:null,mode:k});st.vals[k]=MODES[k].f.map(f=>f[1]);if(mod)mod(st.vals[k]);
@@ -638,7 +639,7 @@ function subHtml(k,m){
   const kw=m.kw,H=cap(kw),f=m.f,lbl=x=>typeof x[0]==='function'?x[0]():x[0];
   const D=withDefaults(k,()=>{const r=calc(),v=st.vals[k].slice();CAPT=[];try{if(m.out)m.out(r,v,st.sys==='ft')}catch(e){}const c=CAPT[0];CAPT=null;return{r,v,c}});
   const{r,v,c}=D,g=r.g,S=r.sum;
-  const dvv=(x,val)=>{const t=x[4];if(t==='O')return(x[5].find(o=>+o[1]===val)||[''])[0];if(t==='N'||t==='P')return fmt(val);if(t==='S')return fmt(val*100,1)+' cm ('+fmt(val*39.3701,1)+' in)';return fmt(val,2)+' m ('+fmt(val*3.28084,1)+' ft)'};
+  const dvv=(x,val)=>{const t=x[4];if(t==='O')return(x[5].find(o=>+o[1]===val)||[''])[0];if(t==='N')return fmt(val);if(t==='P')return fmt(val,3);if(t==='S')return fmt(val*100,1)+' cm ('+fmt(val*39.3701,1)+' in)';return fmt(val,2)+' m ('+fmt(val*3.28084,1)+' ft)'};
   const rg=x=>{const t=x[4];if(t==='O')return x[5].length+' options';if(t==='N'||t==='P')return fmt(x[2])+'–'+fmt(x[3]);if(t==='S')return fmt(x[2]*100,0)+'–'+fmt(x[3]*100,0)+' cm ('+fmt(x[2]*39.3701,1)+'–'+fmt(x[3]*39.3701,1)+' in)';return fmt(x[2],1)+'–'+fmt(x[3],1)+' m ('+fmt(x[2]*3.28084,1)+'–'+fmt(x[3]*3.28084,1)+' ft)'};
   const pos=(x,i)=>x[4]==='O'?0:Math.max(0,Math.min(100,(v[i]-x[2])/(x[3]-x[2])*100));
   const vol=n=>`${fmt(n,3)} m³ (${fmt(n*YD3,3)} yd³, ${fmt(n*35.3147,2)} ft³)`,kgs=n=>`${fmt(n)} kg (${fmt(n*2.20462)} lb)`;
@@ -658,7 +659,7 @@ function subHtml(k,m){
   const pc=x=>fmt(100*x/S,0)+'%';
   o+=`<div class="mbar" role="img" aria-label="Dry volume split"><span style="width:${100*g.c/S}%;background:var(--cement)"></span><span style="width:${100*g.s/S}%;background:var(--sand)"></span><span style="width:${100*g.a/S}%;background:var(--agg)"></span></div><p>The dry volume splits into cement ${pc(g.c)}, sand ${pc(g.s)} and stone ${pc(g.a)}. The American Concrete Institute (ACI), the Portland Cement Association (PCA) and the National Ready Mixed Concrete Association (NRMCA) publish the mix, curing and ordering guidance behind these assumptions.</p>`;
   // Conversion chart
-  const x0=f[0],rows=[.5,1,1.5,2,3,5].map(fa=>{const nv=Math.min(x0[3],x0[1]*fa);return{nv,n:withDefaults(k,()=>calc().net,vs=>{vs[0]=nv;st.waste=0})}}),mx=Math.max(...rows.map(x=>x.n))||1;
+  const x0=f[0],rows=[.5,1,1.5,2,3,5].map(inputVolume=>{const nv=Math.min(x0[3],inputVolume);return{inputVolume,nv,n:withDefaults(k,()=>calc().net,vs=>{vs[0]=nv;st.waste=0})}}),mx=Math.max(...rows.map(x=>x.n))||1;
   o+=`<h2>${H} conversion chart</h2><p><b>The ${kw} conversion chart lists the concrete volume for 6 values of ${lbl(x0).toLowerCase()}, from ${dvv(x0,rows[0].nv)} to ${dvv(x0,rows[5].nv)}.</b> Every row shows cubic metres (m³), cubic yards (yd³), cubic feet (ft³), 80 lb (36.3 kg) bags and weight at 2,400 kg/m³ (150 lb/ft³). All other inputs keep their default values.</p>`;
   o+=`<div class="tw"><table><thead><tr><th>${lbl(x0)}</th><th>m³</th><th>yd³</th><th>ft³</th><th>80 lb bags</th><th>Weight</th></tr></thead><tbody>${rows.map(x=>`<tr><td>${dvv(x0,x.nv)}</td><td>${fmt(x.n,3)}<span class="dbar" style="width:${100*x.n/mx}%"></span></td><td>${fmt(x.n*YD3,3)}</td><td>${fmt(x.n*35.3147,2)}</td><td>${fmt(Math.ceil(x.n/(36.29*.00047)))}</td><td>${fmt(x.n*2400)} kg<br><small>${fmt(x.n*2400*2.20462)} lb</small></td></tr>`).join('')}</tbody></table></div>`;
   o+=`<p><b>1 cubic yard (yd³) equals 27 cubic feet (ft³), 0.7646 cubic metres (m³) and 764.6 litres (L).</b> 1 m³ equals 1.308 yd³, 35.31 ft³ and 1,000 L. 1 inch (in) equals 25.4 millimetres (mm), 1 foot (ft) equals 0.3048 m, and 1 US ton equals 2,000 lb or 907.2 kg.</p>`;
@@ -671,7 +672,7 @@ function subHtml(k,m){
    [`Can I use feet and inches in the ${kw}?`,`Yes, each length field has its own unit menu (m, cm, mm, ft, in, yd), and the Metric and Imperial switch changes the result units.`]];
   m.qa=m.q.concat(gen);
   o+=`<h2>${H} frequently asked questions</h2>${m.qa.map(x=>`<h3>${x[0]}</h3><p>${x[1]}</p>`).join('')}<h2>More concrete calculators</h2><nav><a href="#">concrete calculator</a>${links(m)}</nav>`;
-  return clean(o)}
+  return m.kw.endsWith('mix')?clean(o).replace(`<h2>${H} frequently asked questions</h2>`,`<aside class="note mix-warning"><b>Important:</b> Concrete strength cannot be determined from the nominal mix ratio alone. Actual strength depends on material properties, water-cement ratio, mixing, compaction, curing, and testing. For structural applications, use an approved mix design that complies with the applicable project specifications and local standards.</aside><h2>${H} frequently asked questions</h2>`):clean(o)}
 function route(){const k=SLUG[document.body.dataset.page||''];st.mode=k||'slab';buildModes();buildFields();curNum=0;update()}
 const MX=[['c','Cement parts',.5,2,.25],['s','Sand parts',.5,4,.25],['a','Stone parts',1,8,.25],['wc','Water-cement ratio',.3,.7,.01]];
 $('mixctl').innerHTML='<p id="mixratio"></p>'+MX.map(m=>`<label for="mx${m[0]}">${m[1]}<b id="mv${m[0]}"></b></label><input id="mx${m[0]}" type="range" min="${m[2]}" max="${m[3]}" step="${m[4]}">`).join('');
@@ -679,4 +680,5 @@ function syncMix(){const g=st.cust||GRADES[st.grade];MX.forEach(m=>{$('mx'+m[0])
 MX.forEach(m=>$('mx'+m[0]).addEventListener('input',()=>{const g={...(st.cust||GRADES[st.grade])};g[m[0]]=+$('mx'+m[0]).value;st.cust=g;$('grade').value=4;syncMix();update()}));
 $('grade').addEventListener('change',e=>{const v=+e.target.value;if(v<4){st.grade=v;st.cust=null}else if(!st.cust)st.cust={...GRADES[st.grade]};syncMix();update()});
 syncMix();
+if(document.querySelectorAll)document.querySelectorAll('#grade option').forEach((option,index)=>{if(index<4)option.textContent=`Illustrative nominal mix · ${GRADES[index].c} : ${GRADES[index].s} : ${GRADES[index].a}`});
 if(document.getElementById('fields'))route();

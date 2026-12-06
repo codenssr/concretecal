@@ -93,22 +93,22 @@
   ],
   "rows": [
    [
-    "C15",
+    "Illustrative",
     "1 : 2 : 4",
     "Percorsi, magroni, riempimenti non strutturali"
    ],
    [
-    "C20",
+    "Illustrative",
     "1 : 1,5 : 3",
     "Solette, plinti, lavori generali"
    ],
    [
-    "C25",
+    "Illustrative",
     "1 : 1 : 2",
     "Travi, colonne, elementi armati"
    ],
    [
-    "C30",
+    "Illustrative",
     "1 : 0,75 : 1,5",
     "Pavimenti per carichi pesanti e opere strutturali"
    ]

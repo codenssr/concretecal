@@ -26,6 +26,7 @@ const { ui } = Astro.props;
 <section id="mix-ratios">
   <h2>{ui.mix.h2}</h2>
   <p>{ui.mix.p}</p>
+  <p class="note"><strong>Important:</strong> Concrete strength cannot be determined from the nominal mix ratio alone. Actual strength depends on material properties, water-cement ratio, mixing, compaction, curing, and testing. For structural applications, use an approved mix design that complies with the applicable project specifications and local standards.</p>
   <div class="tw">
     <table>
       <thead><tr>{ui.mix.th.map((h) => <th>{h}</th>)}</tr></thead>

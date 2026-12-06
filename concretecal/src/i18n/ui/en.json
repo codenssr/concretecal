@@ -85,30 +85,30 @@
  },
  "mix": {
   "h2": "Concrete mix ratios and materials",
-  "p": "Ratios are cement : sand : stone by volume. The calculator multiplies wet volume by 1.54 to get the dry material needed, then splits it by the ratio.",
+  "p": "Ratios are cement : sand : stone by volume. The calculator multiplies wet volume by 1.54 to get the dry material needed, then splits it by the ratio. Illustrative nominal mix proportions are provided for general estimation purposes only; these ratios do not guarantee a particular concrete strength or grade.",
   "th": [
-   "Grade",
+   "Illustrative nominal mix",
    "Ratio",
    "Typical use"
   ],
   "rows": [
    [
-    "C15",
+    "Illustrative",
     "1 : 2 : 4",
     "Paths, blinding, non-structural fill"
    ],
    [
-    "C20",
+    "Illustrative",
     "1 : 1.5 : 3",
     "Slabs, footings, general work"
    ],
    [
-    "C25",
+    "Illustrative",
     "1 : 1 : 2",
     "Beams, columns, reinforced members"
    ],
    [
-    "C30",
+    "Illustrative",
     "1 : 0.75 : 1.5",
     "Heavy-duty floors and structural work"
    ]

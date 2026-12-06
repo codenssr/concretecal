@@ -93,22 +93,22 @@
   ],
   "rows": [
    [
-    "C15",
+    "Illustrative",
     "1 : 2 : 4",
     "Chemins, béton de propreté, remblais non structurels"
    ],
    [
-    "C20",
+    "Illustrative",
     "1 : 1,5 : 3",
     "Dalles, semelles, travaux courants"
    ],
    [
-    "C25",
+    "Illustrative",
     "1 : 1 : 2",
     "Poutres, poteaux, éléments armés"
    ],
    [
-    "C30",
+    "Illustrative",
     "1 : 0,75 : 1,5",
     "Sols très sollicités et ouvrages structurels"
    ]

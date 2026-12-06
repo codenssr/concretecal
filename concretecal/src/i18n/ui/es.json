@@ -93,22 +93,22 @@
   ],
   "rows": [
    [
-    "C15",
+    "Illustrative",
     "1 : 2 : 4",
     "Caminos, plantillas, rellenos no estructurales"
    ],
    [
-    "C20",
+    "Illustrative",
     "1 : 1.5 : 3",
     "Losas, zapatas, trabajos generales"
    ],
    [
-    "C25",
+    "Illustrative",
     "1 : 1 : 2",
     "Vigas, columnas, elementos reforzados"
    ],
    [
-    "C30",
+    "Illustrative",
     "1 : 0.75 : 1.5",
     "Pisos de uso pesado y obras estructurales"
    ]

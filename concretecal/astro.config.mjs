@@ -8,7 +8,7 @@ const live = LOCALES.filter((l) => fs.existsSync(new URL(`./src/i18n/ui/${l.code
 
 // Replace with your real domain before building. Also update public/robots.txt, public/llms.txt.
 export default defineConfig({
-  site: 'https://www.concretcal.com',
+  site: 'https://www.concretecal.com',
   output: 'static',
   trailingSlash: 'always',
   // Fallback redirects. Use public/_redirects for real 301 responses on Netlify or Cloudflare Pages.

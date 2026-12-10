@@ -1,5 +1,7 @@
 ---
-const { ui } = Astro.props;
+import { titleCase } from '../lib/titlecase.js';
+const { ui, locale = 'en' } = Astro.props;
+const tc = locale === 'en' ? titleCase : (s) => s;
 ---
 <nav aria-label={ui.jump.label}>
   <a href="#how-to">{ui.jump.items[0]}</a>
@@ -9,22 +11,22 @@ const { ui } = Astro.props;
 </nav>
 
 <section id="how-to">
-  <h2>{ui.how.h2}</h2>
+  <h2>{tc(ui.how.h2)}</h2>
   <ol>{ui.how.steps.map((s) => <li>{s}</li>)}</ol>
 </section>
 
 <section id="formulas">
-  <h2>{ui.formulas.h2}</h2>
+  <h2>{tc(ui.formulas.h2)}</h2>
   {ui.formulas.items.map((f) => (
     <>
-      <h3>{f.h3}</h3>
+      <h3>{tc(f.h3)}</h3>
       <p><code>{f.code}</code>{f.after}</p>
     </>
   ))}
 </section>
 
 <section id="mix-ratios">
-  <h2>{ui.mix.h2}</h2>
+  <h2>{tc(ui.mix.h2)}</h2>
   <p>{ui.mix.p}</p>
   <p class="note"><strong>Important:</strong> Concrete strength cannot be determined from the nominal mix ratio alone. Actual strength depends on material properties, water-cement ratio, mixing, compaction, curing, and testing. For structural applications, use an approved mix design that complies with the applicable project specifications and local standards.</p>
   <div class="tw">
@@ -36,13 +38,13 @@ const { ui } = Astro.props;
 </section>
 
 <section id="faq" class="faqs">
-  <h2>{ui.faq.h2}</h2>
+  <h2>{tc(ui.faq.h2)}</h2>
   <p>{ui.faq.intro}</p>
   {ui.faq.groups.map((g) => (
     <>
-      <h2>{g.title}</h2>
+      <h2>{tc(g.title)}</h2>
       {g.items.map((it) => (
-        <details><summary><h3>{it.q}</h3></summary><p set:html={it.a} /></details>
+        <details><summary><h3>{tc(it.q)}</h3></summary><p set:html={it.a} /></details>
       ))}
     </>
   ))}

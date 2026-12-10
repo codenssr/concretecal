@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import data from '../data/pages.json';
 import { translated } from '../i18n/index.js';
 import { localePath } from '../i18n/locales.js';
+import { titleCase } from '../lib/titlecase.js';
 const statics = data.pages.filter((p) => p.kind === 'static');
 const crumbs = [{ name: 'concrete calculator', path: '/' }, { name: 'Sitemap', path: '/sitemap/' }];
 ---
@@ -18,11 +19,11 @@ const crumbs = [{ name: 'concrete calculator', path: '/' }, { name: 'Sitemap', p
     </nav>
     {data.groups.map((g) => (
       <>
-        <h2>{g.title}</h2>
+        <h2>{titleCase(g.title)}</h2>
         <nav aria-label={g.title}>{g.links.map((l) => <a href={`/${l.slug}/`}>{l.label}</a>)}</nav>
       </>
     ))}
-    <h2>Company and legal</h2>
+    <h2>Company and Legal</h2>
     <nav aria-label="Company and legal">{statics.map((s) => <a href={`/${s.slug}/`}>{s.h1}</a>)}</nav>
   </article>
 </Base>

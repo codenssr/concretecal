@@ -3,7 +3,7 @@
 > Free concrete calculators for slabs, footings, walls, stairs, columns, curbs and more. Each calculator returns volume, cement bags, sand, stone, water, weight and cost estimates.
 
 Site: https://www.concretecal.com/
-Contact: concretecal123@gmail.com
+Contact: contact@concretecal.com
 Sitemap: https://www.concretecal.com/sitemap-index.xml
 
 ## AI usage

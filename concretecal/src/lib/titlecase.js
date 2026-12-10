@@ -58,3 +58,17 @@ export function titleCaseHeadings(html) {
     return open + tokens.map((t) => (t.startsWith('<') ? t : cased[k++])).join('') + close;
   });
 }
+
+// Title-case the text inside every <a> of an HTML string, leaving tags untouched.
+export function titleCaseLinks(html) {
+  if (!html) return html;
+  return html.replace(/(<a\b[^>]*>)([\s\S]*?)(<\/a>)/gi, (_, open, inner, close) => {
+    const tokens = inner.split(/(<[^>]+>)/);
+    const cased = titleCase(tokens.filter((t) => !t.startsWith('<')).join('\u0000')).split('\u0000');
+    let k = 0;
+    return open + tokens.map((t) => (t.startsWith('<') ? t : cased[k++])).join('') + close;
+  });
+}
+
+// Headings and link text together, for page content stored as HTML.
+export const titleCaseHtml = (html) => titleCaseLinks(titleCaseHeadings(html));

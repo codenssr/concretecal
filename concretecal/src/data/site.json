@@ -1,6 +1,6 @@
 {
-  "name": "concrete calculator",
-  "legalName": "concrete calculator",
+  "name": "Concrete Calculator",
+  "legalName": "Concrete Calculator",
   "description": "Free concrete calculators for slabs, footings, walls, stairs and more.",
   "logo": "/logo.png",
   "ogImage": { "path": "/og-image.png", "width": 1200, "height": 630, "alt": "concrete calculator: free concrete volume, bags and cost calculators" },

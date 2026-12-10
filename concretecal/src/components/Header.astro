@@ -1,18 +1,20 @@
 ---
 import { localePath } from '../i18n/locales.js';
+import { titleCase } from '../lib/titlecase.js';
 const { locale = 'en', ui } = Astro.props;
 const home = localePath(locale, '/');
+const tc = locale === 'en' ? titleCase : (s) => s;
 ---
 <div class="topbar">
   <a class="brand" href={home}>
     <svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><rect x="2" y="2" width="22" height="22" rx="4" fill="var(--sky)" stroke="var(--ink)" stroke-width="2"/><path d="M2 13h22M13 2v11M7 13v11M19 13v11" stroke="var(--ink)" stroke-width="2" fill="none"/></svg>
-    concrete calculator
+    Concrete Calculator
   </a>
   <div class="topright">
     <nav class="topnav" aria-label="Main">
-      <a href={home}>{ui.header.calculators}</a>
-      <a href="/about/">{ui.header.about}</a>
-      <a href="/contact/">{ui.header.contact}</a>
+      <a href={home}>{tc(ui.header.calculators)}</a>
+      <a href="/about/">{tc(ui.header.about)}</a>
+      <a href="/contact/">{tc(ui.header.contact)}</a>
     </nav>
     <button class="theme" id="theme" type="button" aria-label={ui.header.themeLabel}>{ui.header.theme}</button>
   </div>

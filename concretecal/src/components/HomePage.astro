@@ -5,11 +5,11 @@ import HomeContent from './HomeContent.astro';
 import data from '../data/pages.json';
 import { getUi } from '../i18n/index.js';
 import { localePath } from '../i18n/locales.js';
-import { titleCase } from '../lib/titlecase.js';
+import { titleCase, titleCaseLinks } from '../lib/titlecase.js';
 const { locale = 'en' } = Astro.props;
 const ui = getUi(locale);
 const tc = locale === 'en' ? titleCase : (s) => s;
-const faq = ui.faq.groups.flatMap((g) => g.items.map((i) => ({ q: i.q, a: i.a })));
+const faq = ui.faq.groups.flatMap((g) => g.items.map((i) => ({ q: locale === 'en' ? titleCase(i.q) : i.q, a: locale === 'en' ? titleCaseLinks(i.a) : i.a })));
 ---
 <Base locale={locale} ui={ui} path={localePath(locale, '/')} title={ui.meta.title} description={ui.meta.description}
   graphName={ui.h1} faq={faq} app={{ name: ui.h1, description: ui.meta.description }} hreflang={true} page="">
@@ -21,7 +21,7 @@ const faq = ui.faq.groups.flatMap((g) => g.items.map((i) => ({ q: i.q, a: i.a })
       <>
         <h3>{tc(ui.dir.groups[i])}</h3>
         <nav aria-label={ui.dir.groups[i]}>
-          {g.links.map((l) => <a href={`/${l.slug}/`} lang="en">{l.label}</a>)}
+          {g.links.map((l) => <a href={`/${l.slug}/`} lang="en">{titleCase(l.label)}</a>)}
         </nav>
       </>
     ))}

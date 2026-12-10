@@ -1,30 +1,32 @@
 ---
 import { localePath } from '../i18n/locales.js';
+import { titleCase } from '../lib/titlecase.js';
 const { locale = 'en', ui, langs = [] } = Astro.props;
 const f = ui.footer;
+const tc = locale === 'en' ? titleCase : (s) => s;
 const home = localePath(locale, '/');
-const calcs = [['/for-slab/', 'Slab'], ['/cubic-yards/', 'Cubic yards'], ['/bags/', 'Bags'], ['/cost/', 'Cost'], ['/driveway/', 'Driveway']];
+const calcs = [['/for-slab/', 'Slab'], ['/cubic-yards/', 'Cubic Yards'], ['/bags/', 'Bags'], ['/cost/', 'Cost'], ['/driveway/', 'Driveway']];
 ---
 <footer class="foot">
   <div class="fgrid">
-    <div><div class="fh">concrete calculator</div><p>{f.tagline}</p></div>
+    <div><div class="fh">Concrete Calculator</div><p>{f.tagline}</p></div>
     <div>
       <div class="fh">{f.calculators}</div>
       {calcs.map(([href, label]) => <a href={href}>{label}</a>)}
-      <a href={home}>{f.allCalculators}</a>
+      <a href={home}>{tc(f.allCalculators)}</a>
     </div>
     <div>
       <div class="fh">{f.company}</div>
-      <a href="/about/">{f.about}</a>
-      <a href="/contact/">{f.contact}</a>
-      <a href="/sitemap/">{f.sitemap}</a>
+      <a href="/about/">{tc(f.about)}</a>
+      <a href="/contact/">{tc(f.contact)}</a>
+      <a href="/sitemap/">{tc(f.sitemap)}</a>
     </div>
     <div>
       <div class="fh">{f.legal}</div>
-      <a href="/privacy-policy/">{f.privacy}</a>
-      <a href="/terms-and-conditions/">{f.terms}</a>
-      <a href="/disclaimer/">{f.disclaimer}</a>
-      <a href="/cookie-policy/">{f.cookies}</a>
+      <a href="/privacy-policy/">{tc(f.privacy)}</a>
+      <a href="/terms-and-conditions/">{tc(f.terms)}</a>
+      <a href="/disclaimer/">{tc(f.disclaimer)}</a>
+      <a href="/cookie-policy/">{tc(f.cookies)}</a>
     </div>
   </div>
   {langs.length > 1 && (

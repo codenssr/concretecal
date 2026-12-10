@@ -1,13 +1,14 @@
 ---
-import { titleCase } from '../lib/titlecase.js';
+import { titleCase, titleCaseLinks } from '../lib/titlecase.js';
 const { ui, locale = 'en' } = Astro.props;
 const tc = locale === 'en' ? titleCase : (s) => s;
+const tcLinks = locale === 'en' ? titleCaseLinks : (s) => s;
 ---
 <nav aria-label={ui.jump.label}>
-  <a href="#how-to">{ui.jump.items[0]}</a>
-  <a href="#formulas">{ui.jump.items[1]}</a>
-  <a href="#mix-ratios">{ui.jump.items[2]}</a>
-  <a href="#faq">{ui.jump.items[3]}</a>
+  <a href="#how-to">{tc(ui.jump.items[0])}</a>
+  <a href="#formulas">{tc(ui.jump.items[1])}</a>
+  <a href="#mix-ratios">{tc(ui.jump.items[2])}</a>
+  <a href="#faq">{tc(ui.jump.items[3])}</a>
 </nav>
 
 <section id="how-to">
@@ -44,7 +45,7 @@ const tc = locale === 'en' ? titleCase : (s) => s;
     <>
       <h2>{tc(g.title)}</h2>
       {g.items.map((it) => (
-        <details><summary><h3>{tc(it.q)}</h3></summary><p set:html={it.a} /></details>
+        <details><summary><h3>{tc(it.q)}</h3></summary><p set:html={tcLinks(it.a)} /></details>
       ))}
     </>
   ))}

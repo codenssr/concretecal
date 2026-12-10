@@ -6,13 +6,15 @@ import site from '../data/site.json';
 import { DEFAULT_LOCALE, localeMeta, localePath } from '../i18n/locales.js';
 import { enabled, getUi } from '../i18n/index.js';
 import { buildGraph, metaDesc } from '../lib/schema.js';
+import { titleCase } from '../lib/titlecase.js';
 
 const {
-  title, description, path = Astro.url.pathname, locale = DEFAULT_LOCALE, ui = getUi(DEFAULT_LOCALE),
+  title: rawTitle, description, path = Astro.url.pathname, locale = DEFAULT_LOCALE, ui = getUi(DEFAULT_LOCALE),
   pageType = 'WebPage', crumbs = [], faq = [], app = null, contactPoint = false, page = '',
   hreflang = false, noindex = false, graphName,
 } = Astro.props;
 
+const title = locale === 'en' ? titleCase(rawTitle) : rawTitle;
 const origin = new URL(Astro.site).origin;
 const meta = localeMeta(locale);
 const abs = (p) => new URL(p, Astro.site).href;
